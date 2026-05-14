@@ -1,0 +1,1988 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ouroboros — The Eternal Cycle of the Pentester's Path</title>
+  <meta name="description" content="A thoroughly organized cybersecurity learning roadmap. Phases, durations, tools, resources, and mentor notes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="icon" type="image/svg+xml" href='data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="35" fill="none" stroke="%23c9a961" stroke-width="6"/><circle cx="80" cy="50" r="6" fill="%23c9a961"/></svg>' />
+</head>
+<body>
+
+<!-- ==================== TOPBAR ==================== -->
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#e6c97a"/>
+            <stop offset="100%" stop-color="#8a7440"/>
+          </linearGradient>
+        </defs>
+        <circle cx="50" cy="50" r="38" fill="none" stroke="url(#g1)" stroke-width="5" stroke-dasharray="220 30"/>
+        <circle cx="86" cy="48" r="5" fill="#e6c97a"/>
+        <circle cx="84" cy="46" r="1.2" fill="#07090d"/>
+      </svg>
+      <div>
+        <div class="brand-text">Ouroboros</div>
+        <div class="brand-sub">The Pentester's Cycle</div>
+      </div>
+    </div>
+    <div class="search">
+      <input id="searchInput" type="text" placeholder="Search any tool, phase, or concept…" />
+    </div>
+    <div class="progress-pill">
+      <span>Progress</span>
+      <b id="progressVal">0%</b>
+      <span>·</span>
+      <span><b id="progressCount">0</b>/<span id="progressTotal">0</span></span>
+    </div>
+  </div>
+</header>
+
+<!-- ==================== LAYOUT ==================== -->
+<div class="layout">
+
+  <!-- ==================== SIDE NAV ==================== -->
+  <aside class="sidenav" id="sidenav">
+    <div class="sidenav-title">Table of the Cycle</div>
+
+    <div class="nav-group">
+      <a class="nav-item" href="#phase-0"><span class="nav-num">00</span> Computer Literacy</a>
+      <a class="nav-item" href="#phase-0-5"><span class="nav-num">0½</span> How the Internet Works</a>
+      <a class="nav-item" href="#phase-1"><span class="nav-num">01</span> Build the Battle Station</a>
+    </div>
+    <div class="nav-group">
+      <a class="nav-item" href="#phase-2"><span class="nav-num">02</span> Linux Mastery</a>
+      <a class="nav-item" href="#phase-3"><span class="nav-num">03</span> Windows Internals</a>
+      <a class="nav-item" href="#phase-4"><span class="nav-num">04</span> Networking</a>
+    </div>
+    <div class="nav-group">
+      <a class="nav-item" href="#phase-5"><span class="nav-num">05</span> Programming</a>
+      <a class="nav-item" href="#phase-6"><span class="nav-num">06</span> Web Fundamentals</a>
+      <a class="nav-item" href="#phase-7"><span class="nav-num">07</span> Security Foundations</a>
+    </div>
+    <div class="nav-group">
+      <a class="nav-item" href="#phase-8"><span class="nav-num">08</span> Reconnaissance</a>
+      <a class="nav-item" href="#phase-9"><span class="nav-num">09</span> Scanning</a>
+      <a class="nav-item" href="#phase-10"><span class="nav-num">10</span> Enumeration</a>
+      <a class="nav-item" href="#phase-11"><span class="nav-num">11</span> Exploitation</a>
+      <a class="nav-item" href="#phase-12"><span class="nav-num">12</span> Post-Exploitation</a>
+      <a class="nav-item" href="#phase-13"><span class="nav-num">13</span> Specializations</a>
+    </div>
+    <div class="nav-group">
+      <a class="nav-item" href="#appx-a"><span class="nav-num">A</span> Install Everything</a>
+      <a class="nav-item" href="#appx-b"><span class="nav-num">B</span> Resources</a>
+      <a class="nav-item" href="#appx-c"><span class="nav-num">C</span> Books</a>
+      <a class="nav-item" href="#appx-d"><span class="nav-num">D</span> Certifications</a>
+      <a class="nav-item" href="#appx-e"><span class="nav-num">E</span> Monthly Plan</a>
+      <a class="nav-item" href="#appx-f"><span class="nav-num">F</span> Mindset &amp; Habits</a>
+    </div>
+  </aside>
+
+  <!-- ==================== MAIN ==================== -->
+  <main id="main">
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero">
+      <div class="hero-ring">
+        <svg viewBox="0 0 200 200" aria-hidden="true">
+          <defs>
+            <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#e6c97a"/>
+              <stop offset="50%" stop-color="#8a7440"/>
+              <stop offset="100%" stop-color="#e6c97a"/>
+            </linearGradient>
+          </defs>
+          <circle cx="100" cy="100" r="80" fill="none" stroke="url(#ring)" stroke-width="2" stroke-dasharray="3 6"/>
+          <circle cx="100" cy="100" r="70" fill="none" stroke="#c9a961" stroke-width="1" opacity="0.4"/>
+          <circle cx="100" cy="100" r="88" fill="none" stroke="#c9a961" stroke-width="1" opacity="0.2"/>
+          <path d="M100,20 A80,80 0 1,1 99,20" fill="none" stroke="#c9a961" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="100" cy="20" r="6" fill="#e6c97a"/>
+          <circle cx="100.5" cy="19" r="1.5" fill="#07090d"/>
+        </svg>
+      </div>
+      <h1>Ouroboros</h1>
+      <div class="hero-tagline">The Pentester's Path · Eternal Cycle · 4-Year Compass</div>
+      <p class="hero-lede">
+        The serpent devours its tail — every ending circles back as a beginning.
+        This is your single, complete map from first keystroke to professional engagement.
+        Thirteen phases. Six appendices. No detours.
+      </p>
+      <div class="hero-meta">
+        <div class="hero-stat"><span class="num">14</span><span class="lbl">Phases</span></div>
+        <div class="hero-stat"><span class="num">6</span><span class="lbl">Appendices</span></div>
+        <div class="hero-stat"><span class="num">~48</span><span class="lbl">Months</span></div>
+        <div class="hero-stat"><span class="num">∞</span><span class="lbl">Iterations</span></div>
+      </div>
+    </section>
+
+    <div class="sigil"><span>I · The Foundation</span></div>
+
+    <!-- ==================== PHASE 0 ==================== -->
+    <section class="phase" id="phase-0" data-tone="foundation">
+      <div class="phase-header">
+        <div class="phase-glyph">0</div>
+        <div>
+          <div class="phase-id">Phase Zero · The Awakening</div>
+          <h2 class="phase-title">Computer Literacy</h2>
+          <div class="phase-subtitle">The unspoken prerequisite — what no curriculum bothers to teach you.</div>
+        </div>
+        <div class="duration-badge">
+          <span class="val">3–4 wks</span>
+          <span class="lbl">Duration</span>
+        </div>
+      </div>
+
+      <div class="scroll">
+        <span class="scroll-title">Mentor's Note</span>
+        You cannot hack a system you do not understand. Every exploit in this document is a clever lie told to a piece of hardware. To tell those lies, you must first know what hardware is, what it does, and what story it is currently being told. This phase makes the rest possible.
+      </div>
+
+      <!-- 0.1 Hardware -->
+      <div class="block">
+        <div class="block-head"><span class="marker">0.1</span><h3>Hardware Fundamentals</h3></div>
+        <p>Be able to explain each component out loud, in your own words, in under thirty seconds.</p>
+        <div class="grid-3">
+          <div class="mini"><div class="mini-title">CPU</div><div class="mini-desc">The brain. Fetches, decodes, executes instructions. Cores, clock speed, cache (L1/L2/L3) — speed lives here.</div></div>
+          <div class="mini"><div class="mini-title">RAM</div><div class="mini-desc">Volatile workspace. Wiped on power-off. Where running programs live and where buffer overflows happen.</div></div>
+          <div class="mini"><div class="mini-title">Storage (HDD / SSD / NVMe)</div><div class="mini-desc">Persistent memory. NVMe ≫ SATA SSD ≫ spinning HDD. Forensics digs through this.</div></div>
+          <div class="mini"><div class="mini-title">Motherboard</div><div class="mini-desc">The nervous system. PCIe lanes, chipset, SATA ports — every other component plugs in here.</div></div>
+          <div class="mini"><div class="mini-title">GPU</div><div class="mini-desc">Parallel-math monster. Renders games — and shreds password hashes at billions of attempts per second.</div></div>
+          <div class="mini"><div class="mini-title">NIC</div><div class="mini-desc">Network Interface Card. Your machine's mouth and ears. Has a MAC address. Wired or wireless.</div></div>
+          <div class="mini"><div class="mini-title">BIOS / UEFI</div><div class="mini-desc">Firmware that boots the machine before any OS exists. Malware that lives here survives OS reinstalls.</div></div>
+          <div class="mini"><div class="mini-title">Bus &amp; I/O</div><div class="mini-desc">The roads data travels between components. PCIe, USB, SATA, DMA — bottlenecks live here.</div></div>
+        </div>
+        <div class="exercise">
+          <div class="ex-title">Practical · Open the Cover</div>
+          <p>On any spare or old machine, physically locate every component above. If you have no spare hardware, watch a five-minute "inside a PC" teardown video, then label them from memory on paper.</p>
+        </div>
+      </div>
+
+      <!-- 0.2 OS -->
+      <div class="block">
+        <div class="block-head"><span class="marker">0.2</span><h3>Operating Systems — What They Actually Are</h3></div>
+        <p>An OS is software that manages hardware and provides services to applications. That is the entire definition. Stop being mystified by it.</p>
+        <div class="grid-3">
+          <div class="mini"><div class="mini-title">Windows (NT)</div><div class="mini-desc">Most desktops. Most enterprise endpoints. Active Directory dominates corporate networks. Your future targets.</div></div>
+          <div class="mini"><div class="mini-title">macOS (Darwin / BSD)</div><div class="mini-desc">Common in tech companies and creative shops. Unix underneath, polished glass on top.</div></div>
+          <div class="mini"><div class="mini-title">Linux (Unix-like)</div><div class="mini-desc">Runs the internet. Servers, routers, IoT, Android, supercomputers. You will live here.</div></div>
+        </div>
+        <p style="margin-top:18px"><b>Core concepts to internalize:</b></p>
+        <ul>
+          <li><b>Kernel</b> — the privileged core that talks to hardware.</li>
+          <li><b>Process</b> — a running instance of a program (has its own memory).</li>
+          <li><b>Thread</b> — a unit of execution inside a process (shares the process's memory).</li>
+          <li><b>File system</b> — how bytes on disk are organized. NTFS (Windows), ext4 (Linux), APFS (macOS).</li>
+          <li><b>User space vs kernel space</b> — protected boundary. Crossing it is a system call.</li>
+          <li><b>System calls</b> — the API that programs use to ask the kernel for things (read a file, open a socket).</li>
+        </ul>
+      </div>
+
+      <!-- 0.3 CLI -->
+      <div class="block">
+        <div class="block-head"><span class="marker">0.3</span><h3>The Command Line</h3></div>
+        <p>From this week forward, every task you <em>can</em> do in a terminal, you <em>do</em> in a terminal.</p>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">Windows · PowerShell / CMD</div><div class="mini-desc">Open with <code>Win+R → powershell</code>. Modern, object-oriented (PowerShell). CMD for legacy compatibility.</div></div>
+          <div class="mini"><div class="mini-title">macOS / Linux · bash · zsh</div><div class="mini-desc">The Terminal app. Decades of UNIX philosophy: small tools, piped together, doing one thing well.</div></div>
+        </div>
+        <p style="margin-top:14px"><b>You must be fluent — no notes — in:</b> changing directories, listing files (including hidden), creating / copying / moving / deleting files and folders, reading file contents, searching text inside files, piping output between commands, redirecting output to a file.</p>
+      </div>
+
+      <!-- 0.4 Typing -->
+      <div class="block">
+        <div class="block-head"><span class="marker">0.4</span><h3>Typing, Shortcuts, Speed</h3></div>
+        <ul>
+          <li><b>60+ WPM minimum.</b> Practice daily for two weeks until you cross this line.</li>
+          <li><b>Touch typing</b> — never look at the keys.</li>
+          <li><b>Keyboard shortcuts</b> — OS, browser, editor. Mouse is a beginner's crutch.</li>
+        </ul>
+        <div class="tools">
+          <div class="tool-head">Training Grounds</div>
+          <div class="tool-row"><span class="tool-name">monkeytype.com</span><span class="tool-purpose">Clean, daily speed and accuracy drills. Track WPM curve over weeks.</span></div>
+          <div class="tool-row"><span class="tool-name">keybr.com</span><span class="tool-purpose">Adaptive — drills the keys you're slowest on.</span></div>
+          <div class="tool-row"><span class="tool-name">typing.com</span><span class="tool-purpose">Beginner-friendly lessons if you've never touch-typed.</span></div>
+        </div>
+      </div>
+
+      <!-- 0.5 Editors -->
+      <div class="block">
+        <div class="block-head"><span class="marker">0.5</span><h3>Text Editors — Choose Your Weapon</h3></div>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">VS Code &nbsp; · &nbsp; primary</div><div class="mini-desc">Modern, extensible, the industry default. Install today. Extensions: Python, Remote SSH, GitLens.</div></div>
+          <div class="mini"><div class="mini-title">Sublime Text</div><div class="mini-desc">Lightweight, fast, distraction-free for code.</div></div>
+          <div class="mini"><div class="mini-title">Vim / Neovim</div><div class="mini-desc">Terminal-native. Steep curve. Minimum survival: <code>i</code> to insert, <code>Esc</code> to leave, <code>:wq</code> to save and quit, <code>:q!</code> to abandon.</div></div>
+          <div class="mini"><div class="mini-title">Nano</div><div class="mini-desc">The friendly fallback. Hints at the bottom. Always present on Linux servers.</div></div>
+        </div>
+      </div>
+
+      <!-- 0.6 File formats -->
+      <div class="block">
+        <div class="block-head"><span class="marker">0.6</span><h3>File Formats You Must Recognize on Sight</h3></div>
+        <div class="grid-3">
+          <div class="mini"><div class="mini-title">Text · <code>.txt</code> <code>.md</code></div><div class="mini-desc">Plain text and Markdown. Notes, READMEs, docs.</div></div>
+          <div class="mini"><div class="mini-title">Structured · <code>.json</code> <code>.xml</code> <code>.yaml</code></div><div class="mini-desc">Configs, API payloads, CI/CD pipelines. Read and write all three.</div></div>
+          <div class="mini"><div class="mini-title">Tabular · <code>.csv</code></div><div class="mini-desc">Spreadsheets in plain text. Commas separate values.</div></div>
+          <div class="mini"><div class="mini-title">Web · <code>.html</code> <code>.css</code> <code>.js</code></div><div class="mini-desc">Structure, style, behavior of every page on the web.</div></div>
+          <div class="mini"><div class="mini-title">Scripts · <code>.py</code> <code>.sh</code> <code>.ps1</code></div><div class="mini-desc">Python, Bash, PowerShell. Your weapons of automation.</div></div>
+          <div class="mini"><div class="mini-title">Binaries · <code>.exe</code> <code>.dll</code> <code>.elf</code> <code>.so</code></div><div class="mini-desc">Compiled executables and shared libraries — Windows and Linux flavors.</div></div>
+          <div class="mini"><div class="mini-title">Archives · <code>.zip</code> <code>.tar.gz</code> <code>.7z</code></div><div class="mini-desc">Bundled, often compressed, file collections.</div></div>
+          <div class="mini"><div class="mini-title">Disk images · <code>.iso</code> <code>.img</code></div><div class="mini-desc">Bootable OS installers. Loaded into VMs.</div></div>
+          <div class="mini"><div class="mini-title">Captures · <code>.pcap</code> <code>.pcapng</code></div><div class="mini-desc">Wireshark traffic captures. Frozen network in a file.</div></div>
+          <div class="mini"><div class="mini-title">Crypto · <code>.pem</code> <code>.crt</code> <code>.key</code></div><div class="mini-desc">Certificates and private/public keys. Base64-armored or DER-binary.</div></div>
+        </div>
+      </div>
+
+      <label class="check" data-id="p0"><span class="box"></span> Mark Phase 0 Complete</label>
+    </section>
+
+    <!-- ==================== PHASE 0.5 ==================== -->
+    <section class="phase" id="phase-0-5" data-tone="foundation">
+      <div class="phase-header">
+        <div class="phase-glyph">½</div>
+        <div>
+          <div class="phase-id">Phase Zero-and-a-Half · The Web of Wires</div>
+          <h2 class="phase-title">How the Internet Actually Works</h2>
+          <div class="phase-subtitle">From keystroke to packet to pixel — draw it on paper by the end.</div>
+        </div>
+        <div class="duration-badge"><span class="val">2 wks</span><span class="lbl">Duration</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">0.5.1</span><h3>The Big Picture</h3></div>
+        <ol>
+          <li>Cables — mostly undersea fiber optic — connect buildings.</li>
+          <li>The buildings are data centers; the computers inside are servers.</li>
+          <li>Routers and switches direct traffic between them.</li>
+          <li>A stack of agreed-upon rules — protocols — makes any of it work.</li>
+        </ol>
+        <div class="scroll">
+          <span class="scroll-title">Extra Detail · The Physical Truth</span>
+          <b>~95% of all intercontinental internet traffic</b> flows through undersea fiber-optic cables — not satellites. A handful of submarine cable cuts can sever a country from the network. The internet is a physical thing in a way most users never think about. <b>Tier 1 ISPs</b> (Lumen, AT&amp;T, NTT, Telxius) peer with each other at massive Internet Exchange Points (IXPs) — Amsterdam, Frankfurt, Ashburn, Singapore — and the routes between them are governed by <b>BGP</b>, a protocol built on trust that occasionally collapses spectacularly.
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">0.5.2</span><h3>Client &amp; Server</h3></div>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">Client</div><div class="mini-desc">The thing requesting — your browser, your phone, your laptop. You attack <em>from</em> here.</div></div>
+          <div class="mini"><div class="mini-title">Server</div><div class="mini-desc">The thing responding — a machine somewhere holding data and answering. You attack <em>to</em> here.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">0.5.3</span><h3>IP Addresses</h3></div>
+        <ul>
+          <li><b>IPv4</b> — <code>192.168.1.1</code>. Four octets, 0–255, separated by dots. ~4.3 billion total. Long since exhausted.</li>
+          <li><b>IPv6</b> — <code>2001:0db8:85a3::8a2e:0370:7334</code>. 128-bit, hexadecimal, double-colon collapses zero runs.</li>
+          <li><b>Public IP</b> — globally routable; visible to the internet.</li>
+          <li><b>Private IP</b> — only meaningful inside a LAN. Ranges: <code>10.0.0.0/8</code>, <code>172.16.0.0/12</code>, <code>192.168.0.0/16</code>.</li>
+          <li><b>Loopback</b> — <code>127.0.0.1</code> (IPv4) or <code>::1</code> (IPv6). Your machine talking to itself.</li>
+          <li><b>Link-local</b> — <code>169.254.x.x</code>. When DHCP fails, machines self-assign here.</li>
+          <li><b>CGNAT</b> — <code>100.64.0.0/10</code>. Used by ISPs when even private space is tight.</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">0.5.4</span><h3>DNS — The Phonebook</h3></div>
+        <p>Humans use names. Computers use IPs. DNS converts between them. When you type a URL:</p>
+        <ol>
+          <li>Your machine asks a <b>recursive resolver</b> (often your ISP's, or <code>1.1.1.1</code>, <code>8.8.8.8</code>): "what's the IP for google.com?"</li>
+          <li>The resolver checks its cache. If absent, it asks the <b>root servers</b> (13 named clusters globally).</li>
+          <li>Root points to the <b>TLD server</b> (<code>.com</code>). TLD points to the <b>authoritative server</b> for <code>google.com</code>.</li>
+          <li>The authoritative server returns the IP.</li>
+          <li>Your browser connects to that IP.</li>
+        </ol>
+        <div class="scroll">
+          <span class="scroll-title">Extra Detail · Why This Matters Later</span>
+          DNS is the single most under-defended layer of the internet. Cache poisoning, subdomain takeover, dangling CNAMEs, DNS tunneling for data exfiltration, and DNS rebinding all live here. In recon, <b>certificate transparency logs</b> via <code>crt.sh</code> often reveal subdomains the DNS server itself will not — because every TLS certificate ever issued is publicly logged.
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">0.5.5</span><h3>Ports &amp; Protocols — Memorize These</h3></div>
+        <p>A port is a numbered door on a machine. A protocol is the language spoken at that door.</p>
+        <div class="port-grid">
+          <div class="port"><span class="num">20/21</span><span class="name">FTP</span><span class="desc">file transfer</span></div>
+          <div class="port"><span class="num">22</span><span class="name">SSH</span><span class="desc">secure shell</span></div>
+          <div class="port"><span class="num">23</span><span class="name">Telnet</span><span class="desc">insecure shell</span></div>
+          <div class="port"><span class="num">25</span><span class="name">SMTP</span><span class="desc">send mail</span></div>
+          <div class="port"><span class="num">53</span><span class="name">DNS</span><span class="desc">name lookup</span></div>
+          <div class="port"><span class="num">80</span><span class="name">HTTP</span><span class="desc">web</span></div>
+          <div class="port"><span class="num">110</span><span class="name">POP3</span><span class="desc">mail pull</span></div>
+          <div class="port"><span class="num">143</span><span class="name">IMAP</span><span class="desc">mail sync</span></div>
+          <div class="port"><span class="num">389</span><span class="name">LDAP</span><span class="desc">directory</span></div>
+          <div class="port"><span class="num">443</span><span class="name">HTTPS</span><span class="desc">secure web</span></div>
+          <div class="port"><span class="num">445</span><span class="name">SMB</span><span class="desc">Windows shares</span></div>
+          <div class="port"><span class="num">636</span><span class="name">LDAPS</span><span class="desc">secure LDAP</span></div>
+          <div class="port"><span class="num">3306</span><span class="name">MySQL</span><span class="desc">database</span></div>
+          <div class="port"><span class="num">3389</span><span class="name">RDP</span><span class="desc">Windows remote</span></div>
+          <div class="port"><span class="num">5432</span><span class="name">PostgreSQL</span><span class="desc">database</span></div>
+          <div class="port"><span class="num">5985/86</span><span class="name">WinRM</span><span class="desc">Windows mgmt</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">0.5.6</span><h3>Journey of a Web Request</h3></div>
+        <p>When you type <code>google.com</code> and press Enter:</p>
+        <ol>
+          <li><b>DNS lookup</b> resolves the name to an IP.</li>
+          <li>Your machine starts a <b>TCP three-way handshake</b> (SYN → SYN-ACK → ACK) with the server on port 443.</li>
+          <li><b>TLS handshake</b> negotiates cipher, exchanges keys, establishes encryption.</li>
+          <li>Browser sends an <b>HTTP request</b>: <code>GET / HTTP/2 · Host: google.com</code>.</li>
+          <li>Server returns an <b>HTTP response</b> with HTML.</li>
+          <li>Browser parses HTML, requests CSS / JS / images, builds the DOM, renders the page, executes scripts.</li>
+        </ol>
+        <div class="exercise">
+          <div class="ex-title">Practical · Sketch the Trip</div>
+          <p>On paper, draw all six steps with arrows between client, resolver, and server. Repeat from memory until the diagram appears without thought.</p>
+        </div>
+      </div>
+
+      <label class="check" data-id="p05"><span class="box"></span> Mark Phase 0.5 Complete</label>
+    </section>
+
+    <!-- ==================== PHASE 1 ==================== -->
+    <section class="phase" id="phase-1" data-tone="foundation">
+      <div class="phase-header">
+        <div class="phase-glyph">1</div>
+        <div>
+          <div class="phase-id">Phase One · The Forge</div>
+          <h2 class="phase-title">Build Your Battle Station</h2>
+          <div class="phase-subtitle">A lab is non-negotiable. You hack from this environment forever.</div>
+        </div>
+        <div class="duration-badge"><span class="val">1 wk</span><span class="lbl">Setup</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">1.1</span><h3>Host Machine — Minimum Specs</h3></div>
+        <div class="grid-3">
+          <div class="mini"><div class="mini-title">RAM</div><div class="mini-desc">8 GB minimum · 16+ GB strongly recommended · 32 GB if running multiple VMs simultaneously.</div></div>
+          <div class="mini"><div class="mini-title">Storage</div><div class="mini-desc">256 GB minimum · 512+ GB recommended. SSD non-negotiable for VM I/O.</div></div>
+          <div class="mini"><div class="mini-title">CPU</div><div class="mini-desc">64-bit with virtualization support — Intel VT-x or AMD-V. <b>Enable in BIOS/UEFI.</b></div></div>
+          <div class="mini"><div class="mini-title">Internet</div><div class="mini-desc">Stable connection. Wired beats wireless for VPN-based lab work.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">1.2</span><h3>Virtualization Software</h3></div>
+        <p>You never hack from your host machine. You hack from VMs — a complete computer running as software inside your real one.</p>
+        <div class="tools">
+          <div class="tool-head">Hypervisors</div>
+          <div class="tool-row"><span class="tool-name">VMware Workstation Player</span><span class="tool-purpose">Free for personal use · Windows / Linux · Excellent VM performance.</span></div>
+          <div class="tool-row"><span class="tool-name">VirtualBox</span><span class="tool-purpose">Free, open source · All platforms · Wide community support.</span></div>
+          <div class="tool-row"><span class="tool-name">VMware Fusion</span><span class="tool-purpose">macOS Intel and Apple Silicon · Free personal tier.</span></div>
+          <div class="tool-row"><span class="tool-name">UTM</span><span class="tool-purpose">macOS · Built on QEMU · The Apple Silicon answer.</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">1.3</span><h3>Attacker VM · Kali Linux</h3></div>
+        <p>Download Kali from <code>kali.org</code>. Pull the prebuilt VMware or VirtualBox image — it drops right in.</p>
+        <p>Kali is a Debian-based distro pre-loaded with hundreds of offensive tools: Nmap, Burp, Metasploit, John the Ripper, Wireshark — all bundled, all configured.</p>
+        <p><b>Alternative:</b> Parrot Security OS — same idea, different culture.</p>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">1.4</span><h3>Target VMs · Things You're Allowed to Break</h3></div>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">Metasploitable 2</div><div class="mini-desc">Intentionally vulnerable Linux. Free. Your first kill.</div></div>
+          <div class="mini"><div class="mini-title">Metasploitable 3</div><div class="mini-desc">Modern Windows + Linux versions. More realistic surface.</div></div>
+          <div class="mini"><div class="mini-title">DVWA</div><div class="mini-desc">Damn Vulnerable Web App — every classic web bug, one toggle each.</div></div>
+          <div class="mini"><div class="mini-title">OWASP Juice Shop</div><div class="mini-desc">Modern JS-stack vulnerable shop. Gamified challenge tracker built in.</div></div>
+          <div class="mini"><div class="mini-title">VulnHub</div><div class="mini-desc">Free, community-built vulnerable VMs. Endless rotation.</div></div>
+          <div class="mini"><div class="mini-title">Windows 10 / 11 Eval</div><div class="mini-desc">Microsoft's free 90-day eval images. Practice on real Windows.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">1.5</span><h3>Snapshots — Your Time Machine</h3></div>
+        <p>After installing each VM, take a snapshot. Snapshots let you revert to a clean state after you break something. <b>You will break things.</b> Snapshot before every major change.</p>
+        <div class="scroll">
+          <span class="scroll-title">Habit · The Three-Snapshot Rule</span>
+          For every VM, keep three labelled snapshots: <b>"Fresh Install"</b> (untouched), <b>"Baseline Configured"</b> (your tools and notes), and <b>"Before Experiment"</b> (rotating). You never lose more than a session's worth of work.
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">1.6</span><h3>Lab Networking</h3></div>
+        <p>Configure VMs on a <b>Host-Only</b> or <b>NAT</b> network.</p>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">Host-Only</div><div class="mini-desc">VMs talk to each other and host only — no internet. Safest for malware analysis.</div></div>
+          <div class="mini"><div class="mini-title">NAT</div><div class="mini-desc">VMs share the host's internet but are not directly reachable from outside. Default for most lab work.</div></div>
+        </div>
+        <div class="warn">
+          <span class="w-title">Hard Rule</span>
+          Never expose intentionally vulnerable VMs to the public internet. Bridged mode + an open vulnerability is how lab boxes become someone else's botnet within minutes.
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">1.7</span><h3>Note-Taking System</h3></div>
+        <p>You will forget 80% of what you learn unless you write it down. Pick one and commit.</p>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">Obsidian &nbsp; · &nbsp; recommended</div><div class="mini-desc">Free, local, Markdown, plugin ecosystem (Templater, Excalidraw, Dataview). Your data stays yours.</div></div>
+          <div class="mini"><div class="mini-title">Notion</div><div class="mini-desc">Cloud-based, beautiful, collaborative. Data lives on their servers.</div></div>
+          <div class="mini"><div class="mini-title">CherryTree</div><div class="mini-desc">Hierarchical, Linux-friendly, popular among OSCP candidates.</div></div>
+          <div class="mini"><div class="mini-title">Joplin</div><div class="mini-desc">Open-source Evernote alternative. End-to-end encrypted sync optional.</div></div>
+        </div>
+        <div class="scroll">
+          <span class="scroll-title">Suggested Vault Structure</span>
+          <code>/00-Index</code> · <code>/01-Phases</code> (one note per phase) · <code>/02-Tools</code> (one note per tool — purpose, flags, examples) · <code>/03-Techniques</code> (one per technique — SQLi, XSS, kerberoasting) · <code>/04-Boxes</code> (one per HTB/THM machine) · <code>/05-Cheatsheets</code> · <code>/06-Reports</code>. Tag aggressively. Link liberally.
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">1.8</span><h3>Password Manager</h3></div>
+        <p>Install one. Generate unique 20+ character passwords for every account from this day forward.</p>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">Bitwarden</div><div class="mini-desc">Cloud-sync, free tier excellent, audited, open source.</div></div>
+          <div class="mini"><div class="mini-title">KeePassXC</div><div class="mini-desc">Local file (.kdbx) — you control sync. Air-gap friendly.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">1.9</span><h3>VPN Client</h3></div>
+        <p>HackTheBox and TryHackMe issue OpenVPN configuration files. You'll connect into their lab networks daily.</p>
+        <div class="tools">
+          <div class="tool-head">VPN Stack</div>
+          <div class="tool-row"><span class="tool-name">openvpn</span><span class="tool-purpose">CLI client. <code>sudo openvpn lab.ovpn</code> — read the routes printed at connect.</span></div>
+          <div class="tool-row"><span class="tool-name">Mullvad / ProtonVPN</span><span class="tool-purpose">For personal privacy. Not a substitute for written authorization.</span></div>
+        </div>
+        <div class="warn">
+          <span class="w-title">Legal Reality</span>
+          A VPN hides your IP. It does not grant authorization. Touching a system without written permission is a crime in nearly every jurisdiction. The CFAA, Computer Misuse Act, and equivalents do not care about your VPN.
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">1.10</span><h3>GitHub Account</h3></div>
+        <p>Create one with a professional handle. This becomes your portfolio — write-ups, scripts, custom tools. Recruiters look here before they look at your resume.</p>
+      </div>
+
+      <label class="check" data-id="p1"><span class="box"></span> Mark Phase 1 Complete</label>
+    </section>
+
+    <div class="sigil"><span>II · The Terrain</span></div>
+
+    <!-- ==================== PHASE 2 ==================== -->
+    <section class="phase" id="phase-2" data-tone="terrain">
+      <div class="phase-header">
+        <div class="phase-glyph">2</div>
+        <div>
+          <div class="phase-id">Phase Two · The Penguin's Domain</div>
+          <h2 class="phase-title">Linux Mastery</h2>
+          <div class="phase-subtitle">The longest single-skill investment in your foundation. Earn it.</div>
+        </div>
+        <div class="duration-badge"><span class="val">2–3 mo</span><span class="lbl">Duration</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">2.1</span><h3>Filesystem Hierarchy</h3></div>
+        <div class="grid-3">
+          <div class="mini"><div class="mini-title"><code>/</code></div><div class="mini-desc">Root — the top of the tree. Everything descends from here.</div></div>
+          <div class="mini"><div class="mini-title"><code>/home</code></div><div class="mini-desc">User home directories. Personal files, dotfiles, configs.</div></div>
+          <div class="mini"><div class="mini-title"><code>/root</code></div><div class="mini-desc">Home directory of the root user. Distinct from <code>/</code>.</div></div>
+          <div class="mini"><div class="mini-title"><code>/etc</code></div><div class="mini-desc">System-wide configuration files. <code>/etc/passwd</code>, <code>/etc/shadow</code>, <code>/etc/ssh</code>.</div></div>
+          <div class="mini"><div class="mini-title"><code>/var</code></div><div class="mini-desc">Variable data — logs, mail spools, caches, databases.</div></div>
+          <div class="mini"><div class="mini-title"><code>/var/log</code></div><div class="mini-desc">System and service logs. <code>auth.log</code>, <code>syslog</code>, app-specific.</div></div>
+          <div class="mini"><div class="mini-title"><code>/tmp</code></div><div class="mini-desc">Temporary files. Often world-writable. Cleared on reboot.</div></div>
+          <div class="mini"><div class="mini-title"><code>/usr</code></div><div class="mini-desc">User programs, libraries, docs. <code>/usr/bin</code>, <code>/usr/local</code>.</div></div>
+          <div class="mini"><div class="mini-title"><code>/bin · /sbin</code></div><div class="mini-desc">Essential binaries. <code>/sbin</code> is for admin tools.</div></div>
+          <div class="mini"><div class="mini-title"><code>/opt</code></div><div class="mini-desc">Optional / third-party software, often self-contained.</div></div>
+          <div class="mini"><div class="mini-title"><code>/proc</code></div><div class="mini-desc">Virtual filesystem exposing kernel and process info. <code>/proc/cpuinfo</code>, <code>/proc/&lt;PID&gt;/</code>.</div></div>
+          <div class="mini"><div class="mini-title"><code>/dev</code></div><div class="mini-desc">Device files. <code>/dev/null</code>, <code>/dev/sda</code>, <code>/dev/urandom</code>.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">2.2</span><h3>Essential Commands — Fluency, Not Familiarity</h3></div>
+        <div class="tools">
+          <div class="tool-head">Navigation</div>
+          <div class="tool-row"><span class="tool-name">pwd</span><span class="tool-purpose">Print working directory.</span></div>
+          <div class="tool-row"><span class="tool-name">cd</span><span class="tool-purpose">Change directory. <code>cd -</code> jumps to previous.</span></div>
+          <div class="tool-row"><span class="tool-name">ls -lah</span><span class="tool-purpose">List with permissions, hidden, human-readable sizes.</span></div>
+          <div class="tool-row"><span class="tool-name">tree</span><span class="tool-purpose">Recursive directory tree visual.</span></div>
+        </div>
+        <div class="tools" style="margin-top:12px">
+          <div class="tool-head">Files</div>
+          <div class="tool-row"><span class="tool-name">cp · mv · rm</span><span class="tool-purpose">Copy, move, delete. <code>-r</code> for recursive.</span></div>
+          <div class="tool-row"><span class="tool-name">mkdir -p · rmdir</span><span class="tool-purpose">Create / remove directories. <code>-p</code> makes parents.</span></div>
+          <div class="tool-row"><span class="tool-name">touch · ln -s</span><span class="tool-purpose">Empty file / create symlink.</span></div>
+        </div>
+        <div class="tools" style="margin-top:12px">
+          <div class="tool-head">Viewing &amp; searching text</div>
+          <div class="tool-row"><span class="tool-name">cat · less · head · tail -f</span><span class="tool-purpose">Read whole / paginated / first / live-tail.</span></div>
+          <div class="tool-row"><span class="tool-name">grep -rniE</span><span class="tool-purpose">Recursive, line-numbered, case-insensitive, extended-regex search.</span></div>
+          <div class="tool-row"><span class="tool-name">find / -name "*.conf"</span><span class="tool-purpose">The most useful command on the system. Learn all its operators.</span></div>
+          <div class="tool-row"><span class="tool-name">awk · sed · cut · sort · uniq · wc · tr</span><span class="tool-purpose">Text processing pipeline. Master each in isolation, then chain them.</span></div>
+        </div>
+        <div class="tools" style="margin-top:12px">
+          <div class="tool-head">Users · processes · disks</div>
+          <div class="tool-row"><span class="tool-name">whoami · id · sudo · su</span><span class="tool-purpose">Identity and privilege elevation.</span></div>
+          <div class="tool-row"><span class="tool-name">ps aux · top · htop · kill -9</span><span class="tool-purpose">Process listing, monitoring, termination.</span></div>
+          <div class="tool-row"><span class="tool-name">df -h · du -sh · mount · lsblk</span><span class="tool-purpose">Disk usage and mounts.</span></div>
+        </div>
+        <div class="tools" style="margin-top:12px">
+          <div class="tool-head">Network</div>
+          <div class="tool-row"><span class="tool-name">ip a · ip r</span><span class="tool-purpose">Modern replacement for <code>ifconfig</code> / <code>route</code>.</span></div>
+          <div class="tool-row"><span class="tool-name">ss -tunlp</span><span class="tool-purpose">Active sockets with process — replaces <code>netstat</code>.</span></div>
+          <div class="tool-row"><span class="tool-name">ping · traceroute · dig · curl · wget</span><span class="tool-purpose">Reach, route, resolve, request, retrieve.</span></div>
+        </div>
+        <div class="tools" style="margin-top:12px">
+          <div class="tool-head">Packages &amp; services (Debian / Kali)</div>
+          <div class="tool-row"><span class="tool-name">apt update · apt install · apt search</span><span class="tool-purpose">Modern frontend to dpkg.</span></div>
+          <div class="tool-row"><span class="tool-name">systemctl · journalctl -u svc -f</span><span class="tool-purpose">Service control and live log tailing.</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">2.3</span><h3>Permissions Deep Dive</h3></div>
+        <p>Read (4), Write (2), Execute (1) — for owner, group, others.</p>
+        <ul>
+          <li><code>chmod 755 file</code> — owner rwx, group r-x, others r-x.</li>
+          <li><code>chmod u+x file</code> — add execute for owner only.</li>
+          <li><code>chown user:group file</code> — change ownership.</li>
+        </ul>
+        <p style="margin-top:12px"><b>Special bits — privesc gold:</b></p>
+        <div class="grid-3">
+          <div class="mini"><div class="mini-title">SUID (4xxx)</div><div class="mini-desc">Binary runs with owner's privileges. Misconfigured SUID-root binaries are the #1 Linux privesc class.</div></div>
+          <div class="mini"><div class="mini-title">SGID (2xxx)</div><div class="mini-desc">Runs with group's privileges. Also relevant on directories — new files inherit the group.</div></div>
+          <div class="mini"><div class="mini-title">Sticky bit (1xxx)</div><div class="mini-desc">Only the owner can delete files in the directory. Lives on <code>/tmp</code>.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">2.4</span><h3>Pipes &amp; Redirection — The Heart of UNIX Power</h3></div>
+        <div class="port-grid">
+          <div class="port"><span class="num">|</span><span class="name">pipe</span><span class="desc">stdout → stdin</span></div>
+          <div class="port"><span class="num">&gt;</span><span class="name">overwrite</span><span class="desc">stdout → file</span></div>
+          <div class="port"><span class="num">&gt;&gt;</span><span class="name">append</span><span class="desc">stdout +→ file</span></div>
+          <div class="port"><span class="num">&lt;</span><span class="name">input</span><span class="desc">file → stdin</span></div>
+          <div class="port"><span class="num">2&gt;</span><span class="name">stderr</span><span class="desc">errors → file</span></div>
+          <div class="port"><span class="num">&amp;&gt;</span><span class="name">both</span><span class="desc">out + err → file</span></div>
+          <div class="port"><span class="num">2&gt;&amp;1</span><span class="name">merge</span><span class="desc">stderr → stdout</span></div>
+          <div class="port"><span class="num">tee</span><span class="name">fork</span><span class="desc">to file + onward</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">2.5</span><h3>Bash Scripting</h3></div>
+        <p>Start small. Build up.</p>
+        <ul>
+          <li>Variables, quoting (single vs double vs no), parameter expansion.</li>
+          <li>Conditionals — <code>if</code> / <code>elif</code> / <code>else</code> / <code>case</code>.</li>
+          <li>Loops — <code>for</code>, <code>while</code>, <code>until</code>.</li>
+          <li>Functions, return values, exit codes (<code>$?</code>).</li>
+          <li>Reading input, command substitution (<code>$(...)</code>).</li>
+          <li>Argument parsing — <code>$1 $2 $@ $#</code>.</li>
+        </ul>
+        <div class="exercise">
+          <div class="ex-title">First Real Tool</div>
+          <p>Write a script that pings every IP in a /24 subnet and reports which hosts respond. Output should be sorted and timestamped. This is your first real tool — keep it in your GitHub.</p>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">2.6</span><h3>Cron &amp; Scheduled Tasks</h3></div>
+        <p><code>crontab -e</code> edits your user's cron table. The five-field syntax:</p>
+        <p style="font-family:var(--mono); color:var(--gold-bright); font-size:14px; margin: 10px 0; padding-left: 20px;">
+          <code>min(0-59) hour(0-23) day(1-31) month(1-12) weekday(0-6) command</code>
+        </p>
+        <p>System cron lives in <code>/etc/crontab</code>, <code>/etc/cron.d/</code>, and the <code>hourly/daily/weekly/monthly</code> directories. Misconfigured cron jobs running as root with writable scripts are a classic privesc.</p>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">2.7</span><h3>Resources</h3></div>
+        <div class="resources">
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag book">Book</span><span><b>Linux Basics for Hackers</b> — OccupyTheWeb. Start here.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag book">Book</span><span><b>The Linux Command Line</b> — William Shotts. Free PDF, comprehensive.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag book">Book</span><span><b>How Linux Works</b> — Brian Ward. Internals at a readable level.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag lab">Lab</span><span><b>OverTheWire: Bandit</b> — wargame, level by level. Do every one.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag">Free</span><span><b>Linux Journey</b> — linuxjourney.com — interactive site.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag lab">Lab</span><span><b>TryHackMe Linux Fundamentals</b> — 1, 2, 3.</span></a>
+        </div>
+      </div>
+
+      <label class="check" data-id="p2"><span class="box"></span> Mark Phase 2 Complete</label>
+    </section>
+
+    <!-- ==================== PHASE 3 ==================== -->
+    <section class="phase" id="phase-3" data-tone="terrain">
+      <div class="phase-header">
+        <div class="phase-glyph">3</div>
+        <div>
+          <div class="phase-id">Phase Three · The Glass House</div>
+          <h2 class="phase-title">Windows Internals</h2>
+          <div class="phase-subtitle">Most corporate networks are Windows. You will pentest this OS more than any other.</div>
+        </div>
+        <div class="duration-badge"><span class="val">1–2 mo</span><span class="lbl">Duration</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">3.1</span><h3>Architecture</h3></div>
+        <ul>
+          <li><b>NT kernel</b> — the core that has powered every Windows since NT 3.1 (1993).</li>
+          <li><b>User mode vs kernel mode</b> — the privilege boundary. Ring 3 vs Ring 0.</li>
+          <li><b>Win32 API</b> — the system call surface user-mode programs talk to.</li>
+          <li><b>Services</b> — long-running background processes managed by Service Control Manager (SCM).</li>
+          <li><b>Scheduled Tasks</b> — Windows cron equivalent, via Task Scheduler.</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">3.2</span><h3>File System &amp; ACLs</h3></div>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">NTFS</div><div class="mini-desc">The modern Windows filesystem. Journaling, compression, encryption (EFS), permissions, ADS.</div></div>
+          <div class="mini"><div class="mini-title">ACLs</div><div class="mini-desc">Access Control Lists. Per-principal, per-action, with inheritance. Far more granular than UNIX rwx.</div></div>
+          <div class="mini"><div class="mini-title">Hidden Files</div><div class="mini-desc">Files with the Hidden attribute set. Trivially revealed but commonly missed.</div></div>
+          <div class="mini"><div class="mini-title">Alternate Data Streams</div><div class="mini-desc">NTFS oddity: a file can hold extra hidden "streams" — <code>file.txt:hidden.exe</code>. Malware loves this.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">3.3</span><h3>The Registry</h3></div>
+        <p>Hierarchical database of system and user settings. Open <code>regedit</code> and explore.</p>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">HKLM</div><div class="mini-desc">HKEY_LOCAL_MACHINE — system-wide settings, services, installed software.</div></div>
+          <div class="mini"><div class="mini-title">HKCU</div><div class="mini-desc">HKEY_CURRENT_USER — current user's preferences.</div></div>
+          <div class="mini"><div class="mini-title">HKCR</div><div class="mini-desc">HKEY_CLASSES_ROOT — file extension and COM associations.</div></div>
+          <div class="mini"><div class="mini-title">HKU · HKCC</div><div class="mini-desc">All users / current hardware profile.</div></div>
+        </div>
+        <div class="scroll">
+          <span class="scroll-title">Why It Matters</span>
+          Malware persists in <code>HKLM\Software\Microsoft\Windows\CurrentVersion\Run</code> and a dozen sibling keys. Credentials sometimes sit in <b>AutoLogon</b> registry values in plaintext. Service binary paths in the registry are a classic privesc vector.
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">3.4</span><h3>PowerShell</h3></div>
+        <p>Microsoft's modern shell. PowerShell is to Windows what bash is to Linux. <b>Non-optional.</b></p>
+        <div class="tools">
+          <div class="tool-head">Core Cmdlets</div>
+          <div class="tool-row"><span class="tool-name">Get-Process · Get-Service</span><span class="tool-purpose">Running processes / installed services.</span></div>
+          <div class="tool-row"><span class="tool-name">Get-ChildItem</span><span class="tool-purpose">Directory listing — alias: <code>ls</code>, <code>dir</code>.</span></div>
+          <div class="tool-row"><span class="tool-name">Get-Content</span><span class="tool-purpose">Read file contents — alias: <code>cat</code>, <code>type</code>.</span></div>
+          <div class="tool-row"><span class="tool-name">Invoke-WebRequest · iwr</span><span class="tool-purpose">HTTP client. Returns objects, not text.</span></div>
+          <div class="tool-row"><span class="tool-name">Set-ExecutionPolicy</span><span class="tool-purpose">Script execution policy. <code>-Bypass</code> for one-off testing.</span></div>
+          <div class="tool-row"><span class="tool-name">Select-Object · Where-Object</span><span class="tool-purpose">Object pipeline — PowerShell pipes objects, not text.</span></div>
+        </div>
+        <div class="scroll">
+          <span class="scroll-title">The Object Pipeline</span>
+          Bash pipes are streams of bytes. PowerShell pipes are streams of <b>typed objects</b> — properties, methods, all of it. <code>Get-Process | Where CPU -gt 100 | Sort CPU -desc | Select -First 5</code> is a query, not a text mangling.
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">3.5</span><h3>Active Directory — Vocabulary First</h3></div>
+        <p>The Windows enterprise authentication and directory system. The crown jewel of most pentests.</p>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">Domain · Forest · Tree</div><div class="mini-desc">Administrative boundaries. Forest is the security boundary; domains within share trust.</div></div>
+          <div class="mini"><div class="mini-title">Domain Controller (DC)</div><div class="mini-desc">Server holding the AD database. Owning a DC means owning the domain.</div></div>
+          <div class="mini"><div class="mini-title">Users · Groups · OUs</div><div class="mini-desc">Identities, role bundles, and Organizational Units (containers for group policy targeting).</div></div>
+          <div class="mini"><div class="mini-title">Kerberos</div><div class="mini-desc">Modern AD auth. Tickets, TGTs, TGS. Kerberoasting and AS-REP roasting live here.</div></div>
+          <div class="mini"><div class="mini-title">NTLM</div><div class="mini-desc">Legacy auth. Still present. Pass-the-Hash territory.</div></div>
+          <div class="mini"><div class="mini-title">Group Policy (GPO)</div><div class="mini-desc">Centralized configuration. Misconfigurations propagate domain-wide.</div></div>
+        </div>
+        <p style="margin-top:12px">You won't master AD here — Phase 11 and 13 will revisit. Know the words.</p>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">3.6</span><h3>Resources</h3></div>
+        <div class="resources">
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag lab">Lab</span><span><b>TryHackMe Windows Fundamentals</b> path — 1, 2, 3.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag book">Book</span><span><b>Windows Internals</b> — Russinovich. Graduate-level reference bible.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag">Free</span><span><b>Microsoft Learn</b> — official documentation, surprisingly good.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag video">Video</span><span><b>Sysinternals Primer</b> by Russinovich — old but the foundation.</span></a>
+        </div>
+      </div>
+
+      <label class="check" data-id="p3"><span class="box"></span> Mark Phase 3 Complete</label>
+    </section>
+
+    <!-- ==================== PHASE 4 ==================== -->
+    <section class="phase" id="phase-4" data-tone="terrain">
+      <div class="phase-header">
+        <div class="phase-glyph">4</div>
+        <div>
+          <div class="phase-id">Phase Four · The Wire</div>
+          <h2 class="phase-title">Networking Deep Dive</h2>
+          <div class="phase-subtitle">Hacking <em>is</em> networking. Fog here means fog everywhere.</div>
+        </div>
+        <div class="duration-badge"><span class="val">2 mo</span><span class="lbl">Duration</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">4.1</span><h3>The OSI Model — 7 Layers</h3></div>
+        <p>Asked in every interview. Memorize cold.</p>
+        <ol>
+          <li><b>Physical</b> — cables, signals, voltages, light pulses.</li>
+          <li><b>Data Link</b> — MAC addresses, switches, Ethernet frames, ARP.</li>
+          <li><b>Network</b> — IP addresses, routing. IPv4, IPv6, ICMP.</li>
+          <li><b>Transport</b> — TCP, UDP, port numbers.</li>
+          <li><b>Session</b> — establishing, maintaining, tearing down sessions.</li>
+          <li><b>Presentation</b> — encryption, compression, encoding (TLS lives here).</li>
+          <li><b>Application</b> — HTTP, DNS, SSH, SMTP, FTP.</li>
+        </ol>
+        <p style="margin-top:10px; font-style:italic; color:var(--text-mute);">Mnemonic: <i>Please Do Not Throw Sausage Pizza Away.</i></p>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">4.2</span><h3>TCP/IP Model — The Real-World Four</h3></div>
+        <ol>
+          <li><b>Link</b> — OSI 1+2 combined.</li>
+          <li><b>Internet</b> — IP.</li>
+          <li><b>Transport</b> — TCP / UDP.</li>
+          <li><b>Application</b> — everything else.</li>
+        </ol>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">4.3</span><h3>TCP vs UDP</h3></div>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">TCP</div><div class="mini-desc">Connection-oriented · reliable · ordered · three-way handshake · retransmission. HTTP, SSH, FTP, SMTP.</div></div>
+          <div class="mini"><div class="mini-title">UDP</div><div class="mini-desc">Connectionless · fast · no guarantees · fire-and-forget. DNS, VoIP, gaming, DHCP.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">4.4</span><h3>The Three-Way Handshake</h3></div>
+        <ol>
+          <li><b>Client → Server:</b> SYN — "I want to talk." Carries an initial sequence number.</li>
+          <li><b>Server → Client:</b> SYN-ACK — "Heard you, I want to talk too."</li>
+          <li><b>Client → Server:</b> ACK — "Confirmed. Talking now."</li>
+        </ol>
+        <p style="margin-top:10px">Every scan technique — SYN scan, full connect, FIN, NULL, Xmas — is a game with these flags.</p>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">4.5</span><h3>Subnetting — On Paper</h3></div>
+        <p>CIDR (<code>/24</code>, <code>/16</code>), network and broadcast addresses, usable host ranges.</p>
+        <div class="grid-3">
+          <div class="mini"><div class="mini-title">/24</div><div class="mini-desc">256 addresses · 254 usable · 192.168.1.0–255 · most home networks.</div></div>
+          <div class="mini"><div class="mini-title">/16</div><div class="mini-desc">65,536 addresses · the entire 10.10.0.0 range, for example.</div></div>
+          <div class="mini"><div class="mini-title">/30</div><div class="mini-desc">4 addresses · 2 usable · point-to-point links.</div></div>
+        </div>
+        <div class="exercise">
+          <div class="ex-title">Drill</div>
+          <p>Practice at subnettingpractice.com daily for two weeks. Goal: do a <code>/27</code> in your head without paper.</p>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">4.6</span><h3>DNS — Beyond the Basics</h3></div>
+        <div class="grid-3">
+          <div class="mini"><div class="mini-title">A · AAAA</div><div class="mini-desc">Hostname → IPv4 / IPv6 address.</div></div>
+          <div class="mini"><div class="mini-title">MX</div><div class="mini-desc">Mail exchanger — where to deliver email for a domain.</div></div>
+          <div class="mini"><div class="mini-title">TXT</div><div class="mini-desc">Arbitrary text. SPF, DKIM, domain ownership proofs.</div></div>
+          <div class="mini"><div class="mini-title">CNAME</div><div class="mini-desc">Alias — one name points at another. Subdomain takeovers exploit dangling CNAMEs.</div></div>
+          <div class="mini"><div class="mini-title">NS</div><div class="mini-desc">Name server — who is authoritative for this zone.</div></div>
+          <div class="mini"><div class="mini-title">PTR</div><div class="mini-desc">Reverse lookup — IP → hostname.</div></div>
+          <div class="mini"><div class="mini-title">SOA</div><div class="mini-desc">Start of Authority — zone metadata, serial, refresh times.</div></div>
+          <div class="mini"><div class="mini-title">AXFR · IXFR</div><div class="mini-desc">Zone transfers — if misconfigured, hand you the entire DNS zone.</div></div>
+          <div class="mini"><div class="mini-title">DNSSEC</div><div class="mini-desc">Cryptographic signatures on DNS records. Defends against poisoning.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">4.7</span><h3>HTTP / HTTPS</h3></div>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">Methods</div><div class="mini-desc">GET (read), POST (create), PUT (replace), PATCH (modify), DELETE, HEAD, OPTIONS.</div></div>
+          <div class="mini"><div class="mini-title">Status Codes</div><div class="mini-desc">1xx info · 2xx success · 3xx redirect · 4xx client error · 5xx server error.</div></div>
+          <div class="mini"><div class="mini-title">Headers</div><div class="mini-desc">Host, Cookie, User-Agent, Authorization, Referer, Origin, Content-Type, CORS family.</div></div>
+          <div class="mini"><div class="mini-title">HTTPS</div><div class="mini-desc">HTTP wrapped in TLS. Cert validation, SNI, ALPN, certificate transparency logs.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">4.8</span><h3>Wireshark — Make Packets Visible</h3></div>
+        <p>Install. Capture. Learn to filter by IP, port, protocol. Follow TCP streams. Read packet contents.</p>
+        <div class="tools">
+          <div class="tool-head">Filter Vocabulary</div>
+          <div class="tool-row"><span class="tool-name">ip.addr == 10.0.0.5</span><span class="tool-purpose">Traffic to or from a host.</span></div>
+          <div class="tool-row"><span class="tool-name">tcp.port == 443</span><span class="tool-purpose">All traffic on a TCP port.</span></div>
+          <div class="tool-row"><span class="tool-name">http.request.method == "POST"</span><span class="tool-purpose">All HTTP POSTs.</span></div>
+          <div class="tool-row"><span class="tool-name">dns &amp;&amp; ip.addr == 8.8.8.8</span><span class="tool-purpose">DNS queries to Google.</span></div>
+          <div class="tool-row"><span class="tool-name">Right-click → Follow → TCP Stream</span><span class="tool-purpose">Reconstruct the whole conversation as text.</span></div>
+        </div>
+        <div class="exercise">
+          <div class="ex-title">Demystify a Packet</div>
+          <p>Capture your own DNS lookup for any site. Identify the question, the response, the TTL. Do this until packets stop feeling mystical.</p>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">4.9</span><h3>NAT · Firewalls · VPNs</h3></div>
+        <div class="grid-3">
+          <div class="mini"><div class="mini-title">NAT</div><div class="mini-desc">Network Address Translation — many private IPs share one public IP. Port-based mapping.</div></div>
+          <div class="mini"><div class="mini-title">Firewall</div><div class="mini-desc">Rule-based traffic filter. Stateful (tracks connections) vs stateless. Allow / deny / log.</div></div>
+          <div class="mini"><div class="mini-title">VPN</div><div class="mini-desc">Encrypted tunnel between two points. OpenVPN, WireGuard, IPSec.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">4.10</span><h3>Resources</h3></div>
+        <div class="resources">
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag video">Video</span><span><b>Professor Messer Network+</b> — free, gold-standard fundamentals.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag book">Book</span><span><b>Computer Networking: A Top-Down Approach</b> — Kurose &amp; Ross. The textbook.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag book">Book</span><span><b>TCP/IP Illustrated, Vol. 1</b> — Stevens. The packet-level bible.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag lab">Lab</span><span><b>TryHackMe Networking</b> modules + Wireshark rooms.</span></a>
+        </div>
+      </div>
+
+      <label class="check" data-id="p4"><span class="box"></span> Mark Phase 4 Complete</label>
+    </section>
+
+    <div class="sigil"><span>III · The Craft</span></div>
+
+    <!-- ==================== PHASE 5 ==================== -->
+    <section class="phase" id="phase-5" data-tone="craft">
+      <div class="phase-header">
+        <div class="phase-glyph">5</div>
+        <div>
+          <div class="phase-id">Phase Five · The Living Languages</div>
+          <h2 class="phase-title">Programming &amp; Scripting</h2>
+          <div class="phase-subtitle">Read code · write tools · modify exploits.</div>
+        </div>
+        <div class="duration-badge"><span class="val">3 mo+</span><span class="lbl">Duration</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">5.1</span><h3>Python — Priority One</h3></div>
+        <p>Most security tooling is Python. Learn:</p>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">Syntax &amp; Types</div><div class="mini-desc">Variables, strings, lists, dicts, tuples, sets. F-strings. Type hints.</div></div>
+          <div class="mini"><div class="mini-title">Control Flow</div><div class="mini-desc">if/elif/else, for, while, comprehensions, generators.</div></div>
+          <div class="mini"><div class="mini-title">Functions &amp; Modules</div><div class="mini-desc">def, *args/**kwargs, default args, imports, packages, <code>__init__.py</code>.</div></div>
+          <div class="mini"><div class="mini-title">File I/O · Exceptions</div><div class="mini-desc">Context managers (<code>with open()</code>), try/except/finally, custom exceptions.</div></div>
+          <div class="mini"><div class="mini-title">OOP</div><div class="mini-desc">Classes, inheritance, dunder methods, dataclasses.</div></div>
+          <div class="mini"><div class="mini-title">Environment</div><div class="mini-desc">venv, pip, requirements.txt, pyproject.toml.</div></div>
+        </div>
+        <div class="tools">
+          <div class="tool-head">Libraries You'll Reach For</div>
+          <div class="tool-row"><span class="tool-name">requests</span><span class="tool-purpose">HTTP for humans. Sessions, cookies, headers, JSON.</span></div>
+          <div class="tool-row"><span class="tool-name">socket</span><span class="tool-purpose">Raw TCP/UDP sockets. Build your own port scanner.</span></div>
+          <div class="tool-row"><span class="tool-name">scapy</span><span class="tool-purpose">Craft and parse packets at any layer. ARP, DNS, anything.</span></div>
+          <div class="tool-row"><span class="tool-name">paramiko</span><span class="tool-purpose">SSH client/server programmatically.</span></div>
+          <div class="tool-row"><span class="tool-name">argparse</span><span class="tool-purpose">CLI argument parsing for the tools you build.</span></div>
+          <div class="tool-row"><span class="tool-name">beautifulsoup4 · lxml</span><span class="tool-purpose">HTML parsing for scrapers and recon tools.</span></div>
+          <div class="tool-row"><span class="tool-name">cryptography · hashlib</span><span class="tool-purpose">Crypto primitives and hashing.</span></div>
+        </div>
+        <div class="exercise">
+          <div class="ex-title">Build These — Your First Toolkit</div>
+          <p>1) A multi-threaded TCP port scanner. 2) A directory brute-forcer against your own DVWA. 3) A subdomain enumerator using <code>requests</code> and a wordlist. 4) An HTTP login brute-forcer. Each gets its own GitHub repo with a README.</p>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">5.2</span><h3>Bash — Deeper</h3></div>
+        <p>You should be able to write a 50-line script that automates an entire recon workflow — nmap → parse → feed into gobuster → log results.</p>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">5.3</span><h3>JavaScript — Read, Don't Build</h3></div>
+        <ul>
+          <li>Read JS in web pages — what does the script actually do?</li>
+          <li>Understand the DOM and how scripts mutate it.</li>
+          <li>Recognize XSS payloads and how they execute.</li>
+          <li>Understand <code>fetch</code>, AJAX, and how API calls work from the browser.</li>
+          <li>Read minified code — badly, but well enough to spot the interesting parts.</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">5.4</span><h3>Git &amp; GitHub</h3></div>
+        <div class="tools">
+          <div class="tool-head">Daily Vocabulary</div>
+          <div class="tool-row"><span class="tool-name">git init · clone · status · diff</span><span class="tool-purpose">Inspect state.</span></div>
+          <div class="tool-row"><span class="tool-name">git add · commit · push · pull</span><span class="tool-purpose">Sync your work.</span></div>
+          <div class="tool-row"><span class="tool-name">git branch · checkout · merge · rebase</span><span class="tool-purpose">Parallel histories and integration.</span></div>
+          <div class="tool-row"><span class="tool-name">git log · show · blame</span><span class="tool-purpose">Forensics on the codebase.</span></div>
+          <div class="tool-row"><span class="tool-name">git stash · cherry-pick · reset · revert</span><span class="tool-purpose">Recovery and surgical edits.</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">5.5</span><h3>Later — PowerShell · Go · Rust · C</h3></div>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">PowerShell</div><div class="mini-desc">Essential for Windows post-exploitation. Empire, PowerView, PowerSploit.</div></div>
+          <div class="mini"><div class="mini-title">Go</div><div class="mini-desc">Modern security tooling — gobuster, ffuf, nuclei, naabu — are all Go.</div></div>
+          <div class="mini"><div class="mini-title">Rust</div><div class="mini-desc">Memory-safe systems language. Increasingly common in new tooling and malware.</div></div>
+          <div class="mini"><div class="mini-title">C</div><div class="mini-desc">Required for buffer overflows, shellcode, kernel exploits, deep reverse engineering.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">5.6</span><h3>Resources</h3></div>
+        <div class="resources">
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag book">Free Book</span><span><b>Automate the Boring Stuff with Python</b> — Al Sweigart. Free online.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag book">Book</span><span><b>Black Hat Python, 2nd Ed</b> — Justin Seitz.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag lab">Lab</span><span><b>TryHackMe Python for Pentesters</b>.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag">Free</span><span><b>Real Python</b> — depth on every topic.</span></a>
+        </div>
+      </div>
+
+      <label class="check" data-id="p5"><span class="box"></span> Mark Phase 5 Complete</label>
+    </section>
+
+    <!-- ==================== PHASE 6 ==================== -->
+    <section class="phase" id="phase-6" data-tone="craft">
+      <div class="phase-header">
+        <div class="phase-glyph">6</div>
+        <div>
+          <div class="phase-id">Phase Six · The Glass Cathedral</div>
+          <h2 class="phase-title">Web Fundamentals</h2>
+          <div class="phase-subtitle">Understand the web like a developer — that's how you attack it.</div>
+        </div>
+        <div class="duration-badge"><span class="val">1–2 mo</span><span class="lbl">Duration</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">6.1</span><h3>HTML · CSS · JavaScript</h3></div>
+        <p>Build a small static site. Three pages. Doesn't have to be pretty — has to be made by you.</p>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">6.2</span><h3>How a Modern Web App Works</h3></div>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">Front End</div><div class="mini-desc">Runs in the browser. HTML / CSS / JS. Frameworks: React, Vue, Angular, Svelte.</div></div>
+          <div class="mini"><div class="mini-title">Back End</div><div class="mini-desc">Runs on the server. Python/Flask, Node/Express, PHP, Java/Spring, Ruby/Rails, Go.</div></div>
+          <div class="mini"><div class="mini-title">Database</div><div class="mini-desc">Where data lives. MySQL, PostgreSQL (relational); MongoDB, Redis (non-relational).</div></div>
+          <div class="mini"><div class="mini-title">APIs</div><div class="mini-desc">How front and back talk. REST (most common), GraphQL, gRPC, WebSockets.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">6.3</span><h3>Sessions &amp; Authentication</h3></div>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">Cookies vs Storage</div><div class="mini-desc">Cookies auto-sent with requests. localStorage/sessionStorage accessible to JS only.</div></div>
+          <div class="mini"><div class="mini-title">Session IDs</div><div class="mini-desc">Opaque tokens identifying a logged-in user server-side.</div></div>
+          <div class="mini"><div class="mini-title">JWT</div><div class="mini-desc">JSON Web Tokens — header.payload.signature, base64. Stateless auth.</div></div>
+          <div class="mini"><div class="mini-title">OAuth 2.0</div><div class="mini-desc">Delegated authorization. "Log in with Google."</div></div>
+          <div class="mini"><div class="mini-title">Password Hashing</div><div class="mini-desc">bcrypt, argon2, scrypt. Never MD5 / SHA-1 / plaintext.</div></div>
+          <div class="mini"><div class="mini-title">MFA</div><div class="mini-desc">TOTP (authenticator apps), WebAuthn (hardware keys), SMS (weak).</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">6.4</span><h3>SQL — Speak the Database</h3></div>
+        <p>You can't SQL inject if you don't speak SQL.</p>
+        <div class="tools">
+          <div class="tool-head">Required Vocabulary</div>
+          <div class="tool-row"><span class="tool-name">SELECT · FROM · WHERE</span><span class="tool-purpose">Read data with filters.</span></div>
+          <div class="tool-row"><span class="tool-name">INSERT · UPDATE · DELETE</span><span class="tool-purpose">Modify data.</span></div>
+          <div class="tool-row"><span class="tool-name">JOIN · INNER · LEFT · RIGHT</span><span class="tool-purpose">Combine rows across tables.</span></div>
+          <div class="tool-row"><span class="tool-name">UNION · UNION ALL</span><span class="tool-purpose">Stack result sets. Foundation of UNION-based SQLi.</span></div>
+          <div class="tool-row"><span class="tool-name">Subqueries · GROUP BY · ORDER BY</span><span class="tool-purpose">Queries inside queries; aggregation; ordering.</span></div>
+          <div class="tool-row"><span class="tool-name">information_schema</span><span class="tool-purpose">Meta-database describing the database. SQLi gold mine.</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">6.5</span><h3>Build Something Broken</h3></div>
+        <div class="exercise">
+          <div class="ex-title">The Broken Login</div>
+          <p>Build a tiny vulnerable web app. Login form, SQL backend, no parameterized queries. Then break it with SQL injection. The act of building the bug teaches you what to attack better than any course.</p>
+        </div>
+      </div>
+
+      <label class="check" data-id="p6"><span class="box"></span> Mark Phase 6 Complete</label>
+    </section>
+
+    <!-- ==================== PHASE 7 ==================== -->
+    <section class="phase" id="phase-7" data-tone="craft">
+      <div class="phase-header">
+        <div class="phase-glyph">7</div>
+        <div>
+          <div class="phase-id">Phase Seven · The First Principles</div>
+          <h2 class="phase-title">Security Foundations</h2>
+          <div class="phase-subtitle">The conceptual backbone. Without this, you are running tools blind.</div>
+        </div>
+        <div class="duration-badge"><span class="val">1 mo</span><span class="lbl">Duration</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">7.1</span><h3>The CIA Triad</h3></div>
+        <div class="grid-3">
+          <div class="mini"><div class="mini-title">Confidentiality</div><div class="mini-desc">Only authorized parties read data.</div></div>
+          <div class="mini"><div class="mini-title">Integrity</div><div class="mini-desc">Data isn't altered by unauthorized parties.</div></div>
+          <div class="mini"><div class="mini-title">Availability</div><div class="mini-desc">The system is up and reachable when needed.</div></div>
+        </div>
+        <p style="margin-top:12px">Every attack violates one or more.</p>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">7.2</span><h3>AAA</h3></div>
+        <div class="grid-3">
+          <div class="mini"><div class="mini-title">Authentication</div><div class="mini-desc">Proving who you are. Passwords, keys, biometrics, tokens.</div></div>
+          <div class="mini"><div class="mini-title">Authorization</div><div class="mini-desc">What you are allowed to do once authenticated.</div></div>
+          <div class="mini"><div class="mini-title">Accounting</div><div class="mini-desc">Logging what you did — for forensics and accountability.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">7.3</span><h3>Threat Modeling — STRIDE</h3></div>
+        <div class="grid-3">
+          <div class="mini"><div class="mini-title">Spoofing</div><div class="mini-desc">Pretending to be someone else.</div></div>
+          <div class="mini"><div class="mini-title">Tampering</div><div class="mini-desc">Modifying data without authorization.</div></div>
+          <div class="mini"><div class="mini-title">Repudiation</div><div class="mini-desc">Denying that an action occurred.</div></div>
+          <div class="mini"><div class="mini-title">Information Disclosure</div><div class="mini-desc">Exposing data to unauthorized parties.</div></div>
+          <div class="mini"><div class="mini-title">Denial of Service</div><div class="mini-desc">Making a system unavailable.</div></div>
+          <div class="mini"><div class="mini-title">Elevation of Privilege</div><div class="mini-desc">Gaining capabilities above your authorization.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">7.4</span><h3>Cryptography — Conceptual</h3></div>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">Symmetric</div><div class="mini-desc">Same key encrypts and decrypts. AES-256-GCM is the modern default.</div></div>
+          <div class="mini"><div class="mini-title">Asymmetric</div><div class="mini-desc">Public/private keypair. RSA, ECC, Ed25519. Public encrypts, private decrypts (or signs).</div></div>
+          <div class="mini"><div class="mini-title">Hashing</div><div class="mini-desc">One-way function. SHA-256, SHA-3. Bcrypt/argon2 for passwords (slow on purpose).</div></div>
+          <div class="mini"><div class="mini-title">HMAC</div><div class="mini-desc">Hash with a secret key — integrity + authenticity.</div></div>
+          <div class="mini"><div class="mini-title">TLS</div><div class="mini-desc">How HTTPS combines all of the above to give you a secure channel.</div></div>
+          <div class="mini"><div class="mini-title">PKI</div><div class="mini-desc">Certificates, Certificate Authorities, chains of trust.</div></div>
+        </div>
+        <div class="scroll">
+          <span class="scroll-title">Common Weaknesses</span>
+          MD5 and SHA-1 collisions · weak random number generators · hardcoded keys in source · ECB mode (the "penguin" pattern) · padding oracles · key reuse · IV reuse with stream ciphers · downgrade attacks on TLS · expired or self-signed certs accepted by trusting clients.
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">7.5</span><h3>The Pentest Methodology — Your North Star</h3></div>
+        <ol>
+          <li><b>Pre-engagement</b> — scoping, contracts, rules of engagement (RoE), authorization letter.</li>
+          <li><b>Reconnaissance</b> — passive and active information gathering.</li>
+          <li><b>Scanning</b> — live hosts, open ports, service versions.</li>
+          <li><b>Enumeration</b> — per-service deep inspection.</li>
+          <li><b>Exploitation</b> — initial access.</li>
+          <li><b>Post-Exploitation</b> — privesc, persistence, lateral movement, data discovery.</li>
+          <li><b>Reporting</b> — the work product the client actually pays for.</li>
+        </ol>
+        <p style="margin-top:10px">Every phase that follows in this document expands one of these steps.</p>
+      </div>
+
+      <label class="check" data-id="p7"><span class="box"></span> Mark Phase 7 Complete</label>
+    </section>
+
+    <div class="sigil"><span>IV · The Hunt</span></div>
+
+    <!-- ==================== PHASE 8 ==================== -->
+    <section class="phase" id="phase-8" data-tone="hunt">
+      <div class="phase-header">
+        <div class="phase-glyph">8</div>
+        <div>
+          <div class="phase-id">Phase Eight · The Watcher</div>
+          <h2 class="phase-title">Reconnaissance</h2>
+          <div class="phase-subtitle">Information is the first weapon. Gather before you strike.</div>
+        </div>
+        <div class="duration-badge"><span class="val">2 mo</span><span class="lbl">Duration</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">8.1</span><h3>Passive Recon — No Packets to Target</h3></div>
+        <div class="tools">
+          <div class="tool-head">OSINT &amp; Public Sources</div>
+          <div class="tool-row"><span class="tool-name">whois</span><span class="tool-purpose">Domain registration: registrar, dates, sometimes contacts.</span></div>
+          <div class="tool-row"><span class="tool-name">dig · host · nslookup</span><span class="tool-purpose">DNS records of every type. <code>dig +short ANY example.com</code>.</span></div>
+          <div class="tool-row"><span class="tool-name">dnsrecon</span><span class="tool-purpose">Automated DNS enumeration — records, zone transfer attempts, brute force.</span></div>
+          <div class="tool-row"><span class="tool-name">sublist3r · amass · assetfinder</span><span class="tool-purpose">Subdomain enumeration from public sources.</span></div>
+          <div class="tool-row"><span class="tool-name">crt.sh</span><span class="tool-purpose">Certificate transparency logs — leaks subdomains via issued TLS certs.</span></div>
+          <div class="tool-row"><span class="tool-name">theHarvester</span><span class="tool-purpose">Emails, names, subdomains from search engines and public APIs.</span></div>
+          <div class="tool-row"><span class="tool-name">shodan · censys · fofa</span><span class="tool-purpose">Internet-wide scan engines — find exposed services without scanning.</span></div>
+          <div class="tool-row"><span class="tool-name">Google dorks</span><span class="tool-purpose"><code>site:</code> <code>inurl:</code> <code>filetype:</code> <code>intitle:</code> — surgical search operators.</span></div>
+          <div class="tool-row"><span class="tool-name">Wayback Machine</span><span class="tool-purpose">Historical versions of sites — leaked endpoints, removed admin panels.</span></div>
+          <div class="tool-row"><span class="tool-name">Maltego</span><span class="tool-purpose">Visual link analysis — turn raw OSINT into a graph of relationships.</span></div>
+          <div class="tool-row"><span class="tool-name">GitHub dorks</span><span class="tool-purpose">Search GitHub for leaked secrets, API keys, internal URLs.</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">8.2</span><h3>Active Recon — Now You Touch the Target</h3></div>
+        <div class="tools">
+          <div class="tool-head">First Contact</div>
+          <div class="tool-row"><span class="tool-name">ping · fping · nmap -sn</span><span class="tool-purpose">Ping sweep across a range to identify live hosts.</span></div>
+          <div class="tool-row"><span class="tool-name">nc -v · telnet · curl -I</span><span class="tool-purpose">Banner grabbing — read what a service says when you say hello.</span></div>
+          <div class="tool-row"><span class="tool-name">whatweb</span><span class="tool-purpose">Web tech fingerprinting from a single request.</span></div>
+          <div class="tool-row"><span class="tool-name">wappalyzer</span><span class="tool-purpose">Browser extension or CLI — identifies frameworks, CMSes, JS libs.</span></div>
+          <div class="tool-row"><span class="tool-name">httpx</span><span class="tool-purpose">Fast HTTP probe across a list — title, status, tech, length.</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">8.3</span><h3>Documentation Discipline</h3></div>
+        <p>Every host. Every port. Every service. Every version. Every potential CVE. Recon you don't document is recon you didn't do.</p>
+        <div class="scroll">
+          <span class="scroll-title">Recon Note Template</span>
+          One markdown file per target. Sections: <b>Scope</b>, <b>Hosts</b> (IP, hostnames, OS), <b>Services</b> (per host: port, proto, service, version, notes, CVEs), <b>Web Apps</b> (URL, tech stack, interesting endpoints), <b>Credentials Found</b>, <b>Open Questions</b>, <b>Attack Surface Summary</b>.
+        </div>
+      </div>
+
+      <label class="check" data-id="p8"><span class="box"></span> Mark Phase 8 Complete</label>
+    </section>
+
+    <!-- ==================== PHASE 9 ==================== -->
+    <section class="phase" id="phase-9" data-tone="hunt">
+      <div class="phase-header">
+        <div class="phase-glyph">9</div>
+        <div>
+          <div class="phase-id">Phase Nine · The Sweep</div>
+          <h2 class="phase-title">Scanning</h2>
+          <div class="phase-subtitle">From a list of IPs to a map of doors.</div>
+        </div>
+        <div class="duration-badge"><span class="val">1–2 mo</span><span class="lbl">Duration</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">9.1</span><h3>Nmap — Deep</h3></div>
+        <div class="tools">
+          <div class="tool-head">Scan Types</div>
+          <div class="tool-row"><span class="tool-name">nmap -sS</span><span class="tool-purpose">SYN (stealth) scan. Half-open. Requires raw socket / root.</span></div>
+          <div class="tool-row"><span class="tool-name">nmap -sT</span><span class="tool-purpose">Full TCP connect. Used when raw sockets unavailable.</span></div>
+          <div class="tool-row"><span class="tool-name">nmap -sU</span><span class="tool-purpose">UDP scan. Slower, noisier, but reveals DNS/SNMP/IKE.</span></div>
+          <div class="tool-row"><span class="tool-name">nmap -sA</span><span class="tool-purpose">ACK scan — maps firewall rule sets (open vs filtered).</span></div>
+          <div class="tool-row"><span class="tool-name">-sN · -sF · -sX</span><span class="tool-purpose">NULL · FIN · Xmas — RFC-edge cases that sometimes slip past filters.</span></div>
+        </div>
+        <div class="tools" style="margin-top:12px">
+          <div class="tool-head">Detection &amp; Detail</div>
+          <div class="tool-row"><span class="tool-name">-sV</span><span class="tool-purpose">Service version detection.</span></div>
+          <div class="tool-row"><span class="tool-name">-O</span><span class="tool-purpose">OS fingerprinting.</span></div>
+          <div class="tool-row"><span class="tool-name">-sC</span><span class="tool-purpose">Default safe NSE scripts. Equivalent to <code>--script=default</code>.</span></div>
+          <div class="tool-row"><span class="tool-name">--script vuln</span><span class="tool-purpose">Vulnerability NSE scripts — known-CVE checks.</span></div>
+          <div class="tool-row"><span class="tool-name">-A</span><span class="tool-purpose">Aggressive: <code>-sV -O -sC --traceroute</code>. Noisy. Don't use blind.</span></div>
+        </div>
+        <div class="tools" style="margin-top:12px">
+          <div class="tool-head">Timing &amp; Output</div>
+          <div class="tool-row"><span class="tool-name">-T0 … -T5</span><span class="tool-purpose">Paranoid → insane. <code>-T4</code> is the working default on labs.</span></div>
+          <div class="tool-row"><span class="tool-name">-oA basename</span><span class="tool-purpose">Save in all three formats — <code>.nmap</code>, <code>.xml</code>, <code>.gnmap</code>.</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">9.2</span><h3>Masscan — Speed Over Subtlety</h3></div>
+        <p>Where nmap is a surgeon, masscan is a shotgun. Scan a /16 in minutes, then nmap the live ports for detail.</p>
+        <div class="tools">
+          <div class="tool-head">Workflow</div>
+          <div class="tool-row"><span class="tool-name">masscan -p1-65535 --rate 10000 10.0.0.0/16</span><span class="tool-purpose">Discover everything fast.</span></div>
+          <div class="tool-row"><span class="tool-name">nmap -sV -p &lt;ports&gt; &lt;hosts&gt;</span><span class="tool-purpose">Then nmap the live targets for fingerprints.</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">9.3</span><h3>Firewall / IDS Evasion — Awareness Only (For Now)</h3></div>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title"><code>-f</code></div><div class="mini-desc">Fragment packets to slip past primitive inspection.</div></div>
+          <div class="mini"><div class="mini-title"><code>-D RND:10</code></div><div class="mini-desc">Decoy hosts — your scan appears to come from many sources.</div></div>
+          <div class="mini"><div class="mini-title"><code>--source-port 53</code></div><div class="mini-desc">Spoof a trusted source port (DNS reply mimic).</div></div>
+          <div class="mini"><div class="mini-title">Idle (zombie) scan</div><div class="mini-desc">Use an idle third-party host's IP ID sequence to scan invisibly.</div></div>
+        </div>
+        <p style="margin-top:12px; color:var(--text-mute); font-size:13px;">File these techniques away. They matter at expert level.</p>
+      </div>
+
+      <label class="check" data-id="p9"><span class="box"></span> Mark Phase 9 Complete</label>
+    </section>
+
+    <!-- ==================== PHASE 10 ==================== -->
+    <section class="phase" id="phase-10" data-tone="hunt">
+      <div class="phase-header">
+        <div class="phase-glyph">10</div>
+        <div>
+          <div class="phase-id">Phase Ten · The Inquisitor</div>
+          <h2 class="phase-title">Enumeration</h2>
+          <div class="phase-subtitle">Per-service deep digging. Every door has secrets.</div>
+        </div>
+        <div class="duration-badge"><span class="val">3–4 mo</span><span class="lbl">Duration</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">10.1</span><h3>Web Enumeration</h3></div>
+        <div class="tools">
+          <div class="tool-head">Content &amp; Path Discovery</div>
+          <div class="tool-row"><span class="tool-name">gobuster · dirb</span><span class="tool-purpose">Directory and file brute-forcing.</span></div>
+          <div class="tool-row"><span class="tool-name">ffuf · feroxbuster</span><span class="tool-purpose">Faster modern fuzzers. Recursive, filterable, multi-mode.</span></div>
+          <div class="tool-row"><span class="tool-name">SecLists</span><span class="tool-purpose">Wordlists for every purpose. <code>git clone</code> this today.</span></div>
+        </div>
+        <div class="tools" style="margin-top:12px">
+          <div class="tool-head">Parameter &amp; Endpoint Discovery</div>
+          <div class="tool-row"><span class="tool-name">arjun · paramspider</span><span class="tool-purpose">Discover hidden URL parameters.</span></div>
+          <div class="tool-row"><span class="tool-name">katana · gau · waybackurls</span><span class="tool-purpose">Crawl and harvest URLs from live and archived sources.</span></div>
+          <div class="tool-row"><span class="tool-name">robots.txt · sitemap.xml · security.txt</span><span class="tool-purpose">Manual stops every recon must make.</span></div>
+          <div class="tool-row"><span class="tool-name">Burp Spider · OWASP ZAP Spider</span><span class="tool-purpose">Browser-driven crawling that handles JS.</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">10.2</span><h3>Service-Specific Enumeration</h3></div>
+        <div class="tools">
+          <div class="tool-head">SMB · 139 / 445</div>
+          <div class="tool-row"><span class="tool-name">enum4linux · enum4linux-ng</span><span class="tool-purpose">Users, shares, domain info from SMB.</span></div>
+          <div class="tool-row"><span class="tool-name">smbclient · smbmap</span><span class="tool-purpose">Browse shares, test access, mount.</span></div>
+          <div class="tool-row"><span class="tool-name">crackmapexec · netexec (nxc)</span><span class="tool-purpose">Spray creds, enumerate, execute across many hosts at once.</span></div>
+        </div>
+        <div class="tools" style="margin-top:10px">
+          <div class="tool-head">SMTP · 25 · &nbsp; FTP · 21 · &nbsp; SSH · 22</div>
+          <div class="tool-row"><span class="tool-name">smtp-user-enum</span><span class="tool-purpose">VRFY / EXPN / RCPT to enumerate valid usernames.</span></div>
+          <div class="tool-row"><span class="tool-name">ftp anonymous</span><span class="tool-purpose">Try empty / anonymous login. Banner reveals software version.</span></div>
+          <div class="tool-row"><span class="tool-name">ssh-audit</span><span class="tool-purpose">Algorithms, supported auth methods, known weaknesses.</span></div>
+        </div>
+        <div class="tools" style="margin-top:10px">
+          <div class="tool-head">SNMP · 161/UDP &nbsp; · &nbsp; RPC · 111/135 &nbsp; · &nbsp; NFS · 2049 &nbsp; · &nbsp; LDAP · 389/636</div>
+          <div class="tool-row"><span class="tool-name">onesixtyone · snmpwalk · snmp-check</span><span class="tool-purpose">Try community strings (<code>public</code>, <code>private</code>); walk the OID tree.</span></div>
+          <div class="tool-row"><span class="tool-name">rpcclient · rpcinfo</span><span class="tool-purpose">Enumerate RPC endpoints and users.</span></div>
+          <div class="tool-row"><span class="tool-name">showmount -e</span><span class="tool-purpose">List exported NFS shares.</span></div>
+          <div class="tool-row"><span class="tool-name">ldapsearch</span><span class="tool-purpose">Anonymous bind, query the directory.</span></div>
+        </div>
+        <div class="tools" style="margin-top:10px">
+          <div class="tool-head">Databases · 1433 / 3306 / 5432</div>
+          <div class="tool-row"><span class="tool-name">mysql · psql · sqsh / impacket-mssqlclient</span><span class="tool-purpose">Direct clients — try default creds, fingerprint version, find creds in files.</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">10.3</span><h3>Active Directory Enumeration</h3></div>
+        <div class="tools">
+          <div class="tool-head">AD Mapping &amp; Abuse</div>
+          <div class="tool-row"><span class="tool-name">BloodHound + SharpHound</span><span class="tool-purpose">Collect AD data, render attack paths as a graph. Mandatory.</span></div>
+          <div class="tool-row"><span class="tool-name">BloodHound.py</span><span class="tool-purpose">Pure-Python collector — run from Linux attacker.</span></div>
+          <div class="tool-row"><span class="tool-name">PowerView · PowerSploit</span><span class="tool-purpose">AD enumeration from PowerShell.</span></div>
+          <div class="tool-row"><span class="tool-name">impacket-GetUserSPNs</span><span class="tool-purpose">Identify Kerberoastable accounts (SPNs).</span></div>
+          <div class="tool-row"><span class="tool-name">impacket-GetNPUsers</span><span class="tool-purpose">AS-REP roast — accounts with preauth disabled.</span></div>
+          <div class="tool-row"><span class="tool-name">ldapdomaindump</span><span class="tool-purpose">Dump AD contents into searchable HTML/JSON.</span></div>
+        </div>
+      </div>
+
+      <label class="check" data-id="p10"><span class="box"></span> Mark Phase 10 Complete</label>
+    </section>
+
+    <div class="sigil"><span>V · The Strike</span></div>
+
+    <!-- ==================== PHASE 11 ==================== -->
+    <section class="phase" id="phase-11" data-tone="strike">
+      <div class="phase-header">
+        <div class="phase-glyph">11</div>
+        <div>
+          <div class="phase-id">Phase Eleven · The Breach</div>
+          <h2 class="phase-title">Exploitation</h2>
+          <div class="phase-subtitle">The wide, deep ocean. Phases here run in parallel for years.</div>
+        </div>
+        <div class="duration-badge"><span class="val">6–12 mo</span><span class="lbl">Duration</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">11.1</span><h3>Vulnerability Identification</h3></div>
+        <div class="tools">
+          <div class="tool-head">Sources &amp; Scanners</div>
+          <div class="tool-row"><span class="tool-name">NVD · MITRE CVE · cve.org</span><span class="tool-purpose">Authoritative CVE databases.</span></div>
+          <div class="tool-row"><span class="tool-name">exploit-db.com</span><span class="tool-purpose">Real exploit code, browsable by CVE / app / type.</span></div>
+          <div class="tool-row"><span class="tool-name">searchsploit</span><span class="tool-purpose">Exploit-DB on your terminal. <code>searchsploit apache 2.4.49</code>.</span></div>
+          <div class="tool-row"><span class="tool-name">nuclei</span><span class="tool-purpose">Template-driven scanner. Thousands of community templates.</span></div>
+          <div class="tool-row"><span class="tool-name">Nessus · OpenVAS · Nexpose</span><span class="tool-purpose">Heavy commercial scanners. Loud. Use with care.</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">11.2</span><h3>OWASP Top 10 — Memorize</h3></div>
+        <ol>
+          <li><b>Broken Access Control</b> — IDOR, missing function-level auth, forced browsing.</li>
+          <li><b>Cryptographic Failures</b> — weak algos, plaintext storage, broken TLS.</li>
+          <li><b>Injection</b> — SQL, NoSQL, OS command, LDAP, XPath, template injection.</li>
+          <li><b>Insecure Design</b> — flaws baked in at architecture, not implementation.</li>
+          <li><b>Security Misconfiguration</b> — defaults left on, verbose errors, exposed admin panels.</li>
+          <li><b>Vulnerable &amp; Outdated Components</b> — known-CVE libraries shipped to production.</li>
+          <li><b>Identification &amp; Authentication Failures</b> — credential stuffing, weak password reset, broken MFA.</li>
+          <li><b>Software &amp; Data Integrity Failures</b> — unsigned updates, insecure deserialization.</li>
+          <li><b>Security Logging &amp; Monitoring Failures</b> — attacks succeed silently because no one is watching.</li>
+          <li><b>Server-Side Request Forgery (SSRF)</b> — the server fetches URLs you control; cloud metadata is the prize.</li>
+        </ol>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">11.3</span><h3>Web Attack Skills</h3></div>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">SQL Injection</div><div class="mini-desc">UNION-based · error-based · boolean blind · time blind · second-order. Manual first, then <code>sqlmap</code>.</div></div>
+          <div class="mini"><div class="mini-title">XSS</div><div class="mini-desc">Reflected · stored · DOM-based. Cookie theft, keylogging, redirect, full account takeover.</div></div>
+          <div class="mini"><div class="mini-title">CSRF</div><div class="mini-desc">Exploit the trust a site has in the user's browser.</div></div>
+          <div class="mini"><div class="mini-title">SSRF</div><div class="mini-desc">Exploit the trust a server places in itself — reach internal services and cloud metadata.</div></div>
+          <div class="mini"><div class="mini-title">XXE</div><div class="mini-desc">XML External Entity — file read, SSRF, RCE in older parsers.</div></div>
+          <div class="mini"><div class="mini-title">Insecure Deserialization</div><div class="mini-desc">Java <code>readObject</code>, PHP <code>unserialize</code>, Python <code>pickle</code>. Often RCE.</div></div>
+          <div class="mini"><div class="mini-title">File Upload</div><div class="mini-desc">Bypass MIME / extension / magic-byte checks → drop a webshell → shell.</div></div>
+          <div class="mini"><div class="mini-title">IDOR</div><div class="mini-desc">Change <code>/user/123</code> → <code>/user/124</code> and read someone else's data.</div></div>
+          <div class="mini"><div class="mini-title">JWT Attacks</div><div class="mini-desc"><code>alg:none</code>, algorithm confusion, weak HMAC secret, kid path traversal.</div></div>
+          <div class="mini"><div class="mini-title">Authentication Bypass</div><div class="mini-desc">Logic flaws, password reset abuse, race conditions, response tampering.</div></div>
+          <div class="mini"><div class="mini-title">SSTI</div><div class="mini-desc">Server-Side Template Injection — Jinja2, Twig, Freemarker. Frequently RCE.</div></div>
+          <div class="mini"><div class="mini-title">Open Redirect &amp; Host Header</div><div class="mini-desc">Lower-impact alone — devastating when chained into SSO and OAuth flows.</div></div>
+        </div>
+        <div class="tools" style="margin-top:14px">
+          <div class="tool-head">The Indispensables</div>
+          <div class="tool-row"><span class="tool-name">Burp Suite Community / Pro</span><span class="tool-purpose">Intercepting proxy. Industry standard. Pro is $475/yr — worth it once earning.</span></div>
+          <div class="tool-row"><span class="tool-name">OWASP ZAP</span><span class="tool-purpose">Free alternative to Burp. Good auto-scanner.</span></div>
+          <div class="tool-row"><span class="tool-name">sqlmap</span><span class="tool-purpose">Automated SQLi exploitation. Read its flags — <code>-r</code>, <code>--level</code>, <code>--risk</code>, <code>--tamper</code>.</span></div>
+          <div class="tool-row"><span class="tool-name">PayloadsAllTheThings</span><span class="tool-purpose">Curated payloads for every web bug class. Bookmark and clone.</span></div>
+        </div>
+        <div class="scroll">
+          <span class="scroll-title">The Single Best Free Web Training</span>
+          <b>PortSwigger Web Security Academy</b> — written by the people who make Burp Suite. Free. Lab-driven. The single best web security training on earth. Do every lab from XSS through HTTP/2 desync.
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">11.4</span><h3>Network Attacks</h3></div>
+        <div class="tools">
+          <div class="tool-head">LAN-Level Mischief</div>
+          <div class="tool-row"><span class="tool-name">arpspoof · bettercap</span><span class="tool-purpose">ARP poisoning → MITM on a LAN.</span></div>
+          <div class="tool-row"><span class="tool-name">Responder</span><span class="tool-purpose">LLMNR / NBT-NS / mDNS poisoning. Captures Windows hashes. Default-on goldmine.</span></div>
+          <div class="tool-row"><span class="tool-name">ntlmrelayx (impacket)</span><span class="tool-purpose">Relay captured NTLM auth to other hosts. Often the killshot after Responder.</span></div>
+          <div class="tool-row"><span class="tool-name">mitm6</span><span class="tool-purpose">IPv6-based MITM via DHCPv6 / WPAD on networks where IPv6 is on but unconfigured.</span></div>
+        </div>
+        <div class="tools" style="margin-top:10px">
+          <div class="tool-head">Credential Abuse</div>
+          <div class="tool-row"><span class="tool-name">Pass-the-Hash</span><span class="tool-purpose">Use an NTLM hash to authenticate without cracking it.</span></div>
+          <div class="tool-row"><span class="tool-name">Pass-the-Ticket</span><span class="tool-purpose">Use a stolen Kerberos ticket to impersonate.</span></div>
+          <div class="tool-row"><span class="tool-name">Overpass-the-Hash</span><span class="tool-purpose">Forge a TGT from an NTLM hash. Bridge NTLM → Kerberos.</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">11.5</span><h3>Password Attacks</h3></div>
+        <div class="tools">
+          <div class="tool-head">Online — Against Live Services</div>
+          <div class="tool-row"><span class="tool-name">hydra · medusa · ncrack · patator</span><span class="tool-purpose">Protocol-aware brute forcers. Pick by service.</span></div>
+        </div>
+        <div class="tools" style="margin-top:10px">
+          <div class="tool-head">Offline — Against Captured Hashes</div>
+          <div class="tool-row"><span class="tool-name">john · john --rules</span><span class="tool-purpose">Wordlist + mutation engine. Strong on diverse hash types.</span></div>
+          <div class="tool-row"><span class="tool-name">hashcat -m &lt;mode&gt;</span><span class="tool-purpose">GPU-accelerated. Modern, fast. Memorize mode numbers for common hashes.</span></div>
+          <div class="tool-row"><span class="tool-name">hashid · hash-identifier</span><span class="tool-purpose">Identify hash format before cracking.</span></div>
+        </div>
+        <div class="tools" style="margin-top:10px">
+          <div class="tool-head">Strategies</div>
+          <div class="tool-row"><span class="tool-name">Password Spraying</span><span class="tool-purpose">One password, many accounts. Avoids lockouts.</span></div>
+          <div class="tool-row"><span class="tool-name">Credential Stuffing</span><span class="tool-purpose">Leaked breach creds against new sites. Reuse is rampant.</span></div>
+          <div class="tool-row"><span class="tool-name">cewl · crunch</span><span class="tool-purpose">Custom wordlists — site-derived / pattern-generated.</span></div>
+          <div class="tool-row"><span class="tool-name">rockyou.txt · SecLists</span><span class="tool-purpose">The classic and the curated.</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">11.6</span><h3>Exploitation Frameworks</h3></div>
+        <div class="grid-3">
+          <div class="mini"><div class="mini-title">Metasploit</div><div class="mini-desc">The Swiss army knife. <code>msfconsole</code>, modules, payloads, Meterpreter. Free.</div></div>
+          <div class="mini"><div class="mini-title">Empire / Starkiller</div><div class="mini-desc">PowerShell post-exploitation framework with a web GUI.</div></div>
+          <div class="mini"><div class="mini-title">Cobalt Strike</div><div class="mini-desc">Commercial · expensive · the red-team gold standard. Sliver is the open-source modern alternative.</div></div>
+          <div class="mini"><div class="mini-title">Sliver</div><div class="mini-desc">Open-source modern C2. Go-based implants, multiple transports.</div></div>
+          <div class="mini"><div class="mini-title">Havoc</div><div class="mini-desc">Modern open C2 framework. Active development.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">11.7</span><h3>Binary Exploitation — The Deep Pit</h3></div>
+        <p>Optional but transformative. Months of study for stack-based overflows alone.</p>
+        <div class="grid-3">
+          <div class="mini"><div class="mini-title">x86 / x64 Assembly</div><div class="mini-desc">Registers, calling conventions, stack frames.</div></div>
+          <div class="mini"><div class="mini-title">Stack Overflow</div><div class="mini-desc">Smash the saved return pointer → control execution.</div></div>
+          <div class="mini"><div class="mini-title">ROP</div><div class="mini-desc">Return-Oriented Programming. Chain existing code gadgets.</div></div>
+          <div class="mini"><div class="mini-title">Format Strings</div><div class="mini-desc">Leak stack data with <code>%x</code>; write arbitrary memory with <code>%n</code>.</div></div>
+          <div class="mini"><div class="mini-title">Heap</div><div class="mini-desc">Use-after-free, double-free, tcache poisoning, house-of-* techniques.</div></div>
+          <div class="mini"><div class="mini-title">Mitigations</div><div class="mini-desc">ASLR · DEP/NX · stack canaries · PIE · CFI — and how each is bypassed.</div></div>
+        </div>
+        <div class="tools">
+          <div class="tool-head">Toolchain</div>
+          <div class="tool-row"><span class="tool-name">gdb + pwndbg / gef</span><span class="tool-purpose">Debugger plus modern enhancement plugin.</span></div>
+          <div class="tool-row"><span class="tool-name">radare2 · cutter</span><span class="tool-purpose">Open-source RE framework + GUI.</span></div>
+          <div class="tool-row"><span class="tool-name">Ghidra</span><span class="tool-purpose">NSA-built decompiler. Free. Industry-grade.</span></div>
+          <div class="tool-row"><span class="tool-name">IDA Free · Binary Ninja</span><span class="tool-purpose">Commercial RE tools.</span></div>
+          <div class="tool-row"><span class="tool-name">pwntools (Python)</span><span class="tool-purpose">Exploit development library — automate everything.</span></div>
+          <div class="tool-row"><span class="tool-name">checksec</span><span class="tool-purpose">Inspect a binary's mitigations at a glance.</span></div>
+        </div>
+        <div class="resources" style="margin-top:14px">
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag video">Video</span><span><b>LiveOverflow</b> binary exploitation series — start here.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag lab">Lab</span><span><b>pwn.college</b> — binary exploitation from zero.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag lab">Lab</span><span><b>Nightmare</b> tutorial — full pwn course.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag book">Book</span><span><b>Hacking: The Art of Exploitation</b> — Erickson.</span></a>
+        </div>
+      </div>
+
+      <label class="check" data-id="p11"><span class="box"></span> Mark Phase 11 Complete</label>
+    </section>
+
+    <!-- ==================== PHASE 12 ==================== -->
+    <section class="phase" id="phase-12" data-tone="strike">
+      <div class="phase-header">
+        <div class="phase-glyph">12</div>
+        <div>
+          <div class="phase-id">Phase Twelve · The Inside</div>
+          <h2 class="phase-title">Post-Exploitation</h2>
+          <div class="phase-subtitle">You got a shell. The real work begins.</div>
+        </div>
+        <div class="duration-badge"><span class="val">3–6 mo</span><span class="lbl">Duration</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">12.1</span><h3>Linux Privilege Escalation</h3></div>
+        <div class="tools">
+          <div class="tool-head">Manual Checks</div>
+          <div class="tool-row"><span class="tool-name">sudo -l</span><span class="tool-purpose">What you may run as root with no password or with one.</span></div>
+          <div class="tool-row"><span class="tool-name">find / -perm -u=s -type f 2&gt;/dev/null</span><span class="tool-purpose">All SUID binaries — match against GTFOBins.</span></div>
+          <div class="tool-row"><span class="tool-name">getcap -r / 2&gt;/dev/null</span><span class="tool-purpose">File capabilities (smaller-than-SUID privileges).</span></div>
+          <div class="tool-row"><span class="tool-name">cat /etc/crontab · ls -la /etc/cron.*</span><span class="tool-purpose">Scheduled tasks running as other users.</span></div>
+          <div class="tool-row"><span class="tool-name">uname -a · /etc/os-release</span><span class="tool-purpose">Kernel and distro — last-resort kernel exploits.</span></div>
+        </div>
+        <div class="tools" style="margin-top:10px">
+          <div class="tool-head">Automated Enumeration</div>
+          <div class="tool-row"><span class="tool-name">LinPEAS</span><span class="tool-purpose">The post-exploit enumerator. Colourised, comprehensive.</span></div>
+          <div class="tool-row"><span class="tool-name">LinEnum · linux-smart-enumeration (lse)</span><span class="tool-purpose">Alternatives — sometimes catch what LinPEAS misses.</span></div>
+        </div>
+        <div class="grid-3" style="margin-top:14px">
+          <div class="mini"><div class="mini-title">SUID Abuse</div><div class="mini-desc">GTFOBins lists exact escape commands per binary.</div></div>
+          <div class="mini"><div class="mini-title">Writable Cron</div><div class="mini-desc">Root cron job calls a script you can write to.</div></div>
+          <div class="mini"><div class="mini-title">PATH Hijack</div><div class="mini-desc">Script calls a binary unqualified; you control PATH first.</div></div>
+          <div class="mini"><div class="mini-title">Writable /etc/passwd</div><div class="mini-desc">Inject a root entry with a known password.</div></div>
+          <div class="mini"><div class="mini-title">NFS no_root_squash</div><div class="mini-desc">Mount the share, plant a SUID binary as remote root.</div></div>
+          <div class="mini"><div class="mini-title">Docker Group</div><div class="mini-desc">Member of <code>docker</code> = root via container mount.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">12.2</span><h3>Windows Privilege Escalation</h3></div>
+        <div class="tools">
+          <div class="tool-head">Automated Enumeration</div>
+          <div class="tool-row"><span class="tool-name">WinPEAS</span><span class="tool-purpose">Windows counterpart to LinPEAS.</span></div>
+          <div class="tool-row"><span class="tool-name">PowerUp.ps1</span><span class="tool-purpose">PowerSploit's privesc checks.</span></div>
+          <div class="tool-row"><span class="tool-name">Seatbelt</span><span class="tool-purpose">Local situational awareness — host info, browser data, creds.</span></div>
+        </div>
+        <div class="grid-3" style="margin-top:14px">
+          <div class="mini"><div class="mini-title">Service Misconfig</div><div class="mini-desc">Weak ACLs on service binaries → replace and restart service as SYSTEM.</div></div>
+          <div class="mini"><div class="mini-title">Unquoted Service Path</div><div class="mini-desc">Spaces in path + no quotes → plant binary in earlier directory.</div></div>
+          <div class="mini"><div class="mini-title">AlwaysInstallElevated</div><div class="mini-desc">Registry policy lets users install MSIs as SYSTEM.</div></div>
+          <div class="mini"><div class="mini-title">Token Impersonation</div><div class="mini-desc">PrintSpoofer · GodPotato · JuicyPotatoNG — abuse SeImpersonate.</div></div>
+          <div class="mini"><div class="mini-title">DLL Hijacking</div><div class="mini-desc">Drop a malicious DLL where the loader looks first.</div></div>
+          <div class="mini"><div class="mini-title">Creds in Files / Registry / GPP</div><div class="mini-desc">Unattend.xml, sysprep, AutoLogon, cached GP preferences.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">12.3</span><h3>Persistence</h3></div>
+        <div class="grid-3">
+          <div class="mini"><div class="mini-title">Linux</div><div class="mini-desc">Cron entries · SSH authorized_keys · bashrc · systemd units · web shells.</div></div>
+          <div class="mini"><div class="mini-title">Windows</div><div class="mini-desc">Registry Run keys · Scheduled Tasks · Services · WMI subs · Startup folder.</div></div>
+          <div class="mini"><div class="mini-title">Both</div><div class="mini-desc">Backdoor accounts · web shells · trojanized binaries.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">12.4</span><h3>Lateral Movement &amp; Pivoting</h3></div>
+        <div class="tools">
+          <div class="tool-head">Tunnels &amp; Proxies</div>
+          <div class="tool-row"><span class="tool-name">chisel</span><span class="tool-purpose">Fast TCP/UDP tunnel over HTTP. Pivot through web-only egress.</span></div>
+          <div class="tool-row"><span class="tool-name">ligolo-ng</span><span class="tool-purpose">Modern pivoting tool — TUN interface on attacker, transparent routing.</span></div>
+          <div class="tool-row"><span class="tool-name">sshuttle</span><span class="tool-purpose">SSH-based VPN; transparent for the attacker.</span></div>
+          <div class="tool-row"><span class="tool-name">ssh -L · -R · -D</span><span class="tool-purpose">Local, remote, dynamic (SOCKS) port forwarding.</span></div>
+          <div class="tool-row"><span class="tool-name">proxychains</span><span class="tool-purpose">Route any tool through a SOCKS proxy.</span></div>
+        </div>
+        <div class="tools" style="margin-top:10px">
+          <div class="tool-head">Execution Across Hosts</div>
+          <div class="tool-row"><span class="tool-name">crackmapexec / netexec</span><span class="tool-purpose">Spray creds + execute (smb, winrm, mssql, ssh) at scale.</span></div>
+          <div class="tool-row"><span class="tool-name">evil-winrm</span><span class="tool-purpose">Interactive WinRM shells when port 5985/86 is open.</span></div>
+          <div class="tool-row"><span class="tool-name">impacket-psexec / wmiexec / smbexec</span><span class="tool-purpose">Remote command execution flavours.</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">12.5</span><h3>Data Discovery &amp; Exfiltration · Concepts</h3></div>
+        <ul>
+          <li>Identifying sensitive data — passwords, PII, source code, business secrets.</li>
+          <li>Stealth channels — DNS, HTTPS, ICMP. Awareness, not misuse.</li>
+          <li>Log handling — on real engagements, you preserve logs; you do not tamper unless contracted.</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">12.6</span><h3>Reporting — The Professional Differentiator</h3></div>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">Executive Summary</div><div class="mini-desc">Business language. No jargon. Risk in dollars and reputation.</div></div>
+          <div class="mini"><div class="mini-title">Technical Findings</div><div class="mini-desc">Clear, reproducible steps. CVSS score. Affected assets. Evidence.</div></div>
+          <div class="mini"><div class="mini-title">Screenshots</div><div class="mini-desc">Every step of every exploit. Timestamped if possible.</div></div>
+          <div class="mini"><div class="mini-title">Remediation</div><div class="mini-desc">Specific, actionable, prioritized. Not "patch the system."</div></div>
+        </div>
+        <div class="scroll">
+          <span class="scroll-title">Reference Templates</span>
+          <b>CISA · OWASP · TCM Security · Offensive Security</b> all publish public report templates. Read several, then build your own personal template you can drop findings into within minutes.
+        </div>
+      </div>
+
+      <label class="check" data-id="p12"><span class="box"></span> Mark Phase 12 Complete</label>
+    </section>
+
+    <div class="sigil"><span>VI · The Mastery</span></div>
+
+    <!-- ==================== PHASE 13 ==================== -->
+    <section class="phase" id="phase-13" data-tone="mastery">
+      <div class="phase-header">
+        <div class="phase-glyph">13</div>
+        <div>
+          <div class="phase-id">Phase Thirteen · The Many Paths</div>
+          <h2 class="phase-title">Specializations</h2>
+          <div class="phase-subtitle">After core skills. Choose your kingdom. Lifelong.</div>
+        </div>
+        <div class="duration-badge"><span class="val">Ongoing</span><span class="lbl">Duration</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">13.1</span><h3>Active Directory Mastery</h3></div>
+        <p>Kerberoasting, AS-REP roasting, Silver/Golden/Diamond tickets, S4U abuses, unconstrained / constrained / RBCD delegation, ACL abuse, ADCS (ESC1–ESC8), domain trust attacks, DCSync, DCShadow.</p>
+        <div class="tools">
+          <div class="tool-head">Specialist Toolkit</div>
+          <div class="tool-row"><span class="tool-name">Rubeus</span><span class="tool-purpose">Kerberos ticket manipulation.</span></div>
+          <div class="tool-row"><span class="tool-name">mimikatz · pypykatz</span><span class="tool-purpose">Credential extraction from memory and SAM.</span></div>
+          <div class="tool-row"><span class="tool-name">Certipy · Certify</span><span class="tool-purpose">ADCS abuse — issue certificates as anyone.</span></div>
+          <div class="tool-row"><span class="tool-name">BloodHound CE</span><span class="tool-purpose">Modern open-source edition — attack-path queries.</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">13.2</span><h3>Cloud Pentesting</h3></div>
+        <p>AWS · Azure · GCP. IAM misconfigurations, S3 buckets, instance metadata service (IMDS) abuse, container escapes, role chaining.</p>
+        <div class="tools">
+          <div class="tool-head">Cloud Tools</div>
+          <div class="tool-row"><span class="tool-name">pacu</span><span class="tool-purpose">AWS exploitation framework.</span></div>
+          <div class="tool-row"><span class="tool-name">cloudfox</span><span class="tool-purpose">Identifies attack paths across AWS / Azure.</span></div>
+          <div class="tool-row"><span class="tool-name">ScoutSuite · Prowler</span><span class="tool-purpose">Multi-cloud security auditing.</span></div>
+          <div class="tool-row"><span class="tool-name">roadtools · BloodHound AzureHound</span><span class="tool-purpose">Azure AD / Entra ID enumeration and graphing.</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">13.3</span><h3>Container &amp; Kubernetes</h3></div>
+        <p>Docker escapes (privileged containers, host mounts, capabilities), Kubernetes API abuse, RBAC misconfigurations, pod security policies, etcd access.</p>
+        <div class="tools">
+          <div class="tool-head">K8s Toolkit</div>
+          <div class="tool-row"><span class="tool-name">kubectl</span><span class="tool-purpose">The core Kubernetes CLI.</span></div>
+          <div class="tool-row"><span class="tool-name">peirates</span><span class="tool-purpose">Kubernetes penetration toolkit.</span></div>
+          <div class="tool-row"><span class="tool-name">kube-hunter · kubeaudit</span><span class="tool-purpose">Cluster vulnerability scanning.</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">13.4</span><h3>Mobile</h3></div>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">Android</div><div class="mini-desc">APK reverse: <code>jadx</code>, <code>apktool</code>, <code>dex2jar</code>. Runtime: <code>frida</code>, <code>objection</code>.</div></div>
+          <div class="mini"><div class="mini-title">iOS</div><div class="mini-desc">Harder. Often requires a jailbroken device. Frida bridge, class-dump.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">13.5</span><h3>Wireless</h3></div>
+        <div class="tools">
+          <div class="tool-head">Wireless Toolkit</div>
+          <div class="tool-row"><span class="tool-name">aircrack-ng suite</span><span class="tool-purpose">Capture, deauth, crack WPA2 PSK.</span></div>
+          <div class="tool-row"><span class="tool-name">hcxdumptool · hcxpcapngtool</span><span class="tool-purpose">Modern PMKID capture for WPA2 cracking.</span></div>
+          <div class="tool-row"><span class="tool-name">wifite</span><span class="tool-purpose">Automated wireless audit wrapper.</span></div>
+          <div class="tool-row"><span class="tool-name">eaphammer · hostapd-wpe</span><span class="tool-purpose">Evil-twin and enterprise WPA2 attacks.</span></div>
+          <div class="tool-row"><span class="tool-name">reaver · bully</span><span class="tool-purpose">WPS attacks.</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">13.6</span><h3>IoT · Hardware · Firmware</h3></div>
+        <p>UART, JTAG, SPI flash dumping, glitch attacks, firmware analysis with <code>binwalk</code>, <code>firmwalker</code>, emulation with <code>FAT</code> / <code>QEMU</code>.</p>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">13.7</span><h3>Social Engineering</h3></div>
+        <p>Phishing campaigns (<code>GoPhish</code>, <code>evilginx2</code>), pretexting frameworks (OSINT-driven), vishing, physical assessments (lockpicking, tailgating, RFID cloning).</p>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">13.8</span><h3>Red Team Operations</h3></div>
+        <p>Beyond pentesting — long-duration, stealth-focused, full TTP emulation. MITRE ATT&amp;CK as the lexicon. EDR evasion. Custom tooling. Operational security as a discipline.</p>
+      </div>
+
+      <label class="check" data-id="p13"><span class="box"></span> Mark Phase 13 Complete</label>
+    </section>
+
+    <div class="sigil"><span>VII · The Appendices</span></div>
+
+    <!-- ==================== APPENDIX A ==================== -->
+    <section class="phase appendix" id="appx-a">
+      <div class="phase-header">
+        <div class="phase-glyph">A</div>
+        <div>
+          <div class="phase-id">Appendix A · The Arsenal</div>
+          <h2 class="phase-title">Everything You Must Install</h2>
+          <div class="phase-subtitle">Stack assembled in install order.</div>
+        </div>
+        <div class="duration-badge"><span class="val">Day 1+</span><span class="lbl">Install</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">A.1</span><h3>Phase 0 Setup — Right Now</h3></div>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">VS Code</div><div class="mini-desc">code.visualstudio.com</div></div>
+          <div class="mini"><div class="mini-title">Git</div><div class="mini-desc">git-scm.com</div></div>
+          <div class="mini"><div class="mini-title">Terminal</div><div class="mini-desc">Windows Terminal · iTerm2 (mac) · default on Linux</div></div>
+          <div class="mini"><div class="mini-title">Bitwarden / KeePassXC</div><div class="mini-desc">Password manager — pick one, commit.</div></div>
+          <div class="mini"><div class="mini-title">Obsidian</div><div class="mini-desc">obsidian.md — note vault</div></div>
+          <div class="mini"><div class="mini-title">monkeytype.com</div><div class="mini-desc">Bookmark · daily typing drill</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">A.2</span><h3>Phase 1 Setup — Lab</h3></div>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">VMware Player / VirtualBox</div><div class="mini-desc">Hypervisor</div></div>
+          <div class="mini"><div class="mini-title">Kali Linux ISO</div><div class="mini-desc">kali.org — attacker VM</div></div>
+          <div class="mini"><div class="mini-title">Ubuntu Server</div><div class="mini-desc">ubuntu.com — for self-built target VMs</div></div>
+          <div class="mini"><div class="mini-title">Windows 10/11 Eval</div><div class="mini-desc">Microsoft Edge Dev VMs — 90-day evaluation images</div></div>
+          <div class="mini"><div class="mini-title">Metasploitable 2 &amp; 3</div><div class="mini-desc">Vulnerable practice targets</div></div>
+          <div class="mini"><div class="mini-title">DVWA · OWASP Juice Shop</div><div class="mini-desc">Vulnerable web apps</div></div>
+          <div class="mini"><div class="mini-title">VulnHub VMs</div><div class="mini-desc">Rotating library of vulnerable targets</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">A.3</span><h3>Core Pentest Toolkit (Most Ship with Kali)</h3></div>
+        <div class="tools">
+          <div class="tool-head">Network &amp; Scan</div>
+          <div class="tool-row"><span class="tool-name">nmap · masscan · naabu</span><span class="tool-purpose">Port scanning, fast and detailed.</span></div>
+          <div class="tool-row"><span class="tool-name">wireshark · tcpdump · tshark</span><span class="tool-purpose">Packet capture and analysis.</span></div>
+          <div class="tool-row"><span class="tool-name">responder</span><span class="tool-purpose">Hash harvesting via LLMNR / NBT-NS.</span></div>
+        </div>
+        <div class="tools" style="margin-top:10px">
+          <div class="tool-head">Web</div>
+          <div class="tool-row"><span class="tool-name">Burp Suite Community</span><span class="tool-purpose">Intercepting proxy — the daily driver.</span></div>
+          <div class="tool-row"><span class="tool-name">OWASP ZAP</span><span class="tool-purpose">Free alternative / additional scanner.</span></div>
+          <div class="tool-row"><span class="tool-name">gobuster · ffuf · feroxbuster</span><span class="tool-purpose">Directory / parameter / VHost fuzzing.</span></div>
+          <div class="tool-row"><span class="tool-name">sqlmap</span><span class="tool-purpose">SQL injection automation.</span></div>
+          <div class="tool-row"><span class="tool-name">nuclei</span><span class="tool-purpose">Template-based scanner — community CVE templates.</span></div>
+        </div>
+        <div class="tools" style="margin-top:10px">
+          <div class="tool-head">Auth · Cracking · AD</div>
+          <div class="tool-row"><span class="tool-name">john · hashcat</span><span class="tool-purpose">Offline cracking — CPU and GPU.</span></div>
+          <div class="tool-row"><span class="tool-name">hydra · medusa</span><span class="tool-purpose">Online brute force.</span></div>
+          <div class="tool-row"><span class="tool-name">enum4linux-ng · smbclient · smbmap</span><span class="tool-purpose">SMB enumeration.</span></div>
+          <div class="tool-row"><span class="tool-name">crackmapexec / netexec</span><span class="tool-purpose">Many-host AD/SMB ops.</span></div>
+          <div class="tool-row"><span class="tool-name">impacket suite</span><span class="tool-purpose">psexec, wmiexec, smbexec, secretsdump, ntlmrelayx, GetUserSPNs, GetNPUsers.</span></div>
+          <div class="tool-row"><span class="tool-name">evil-winrm</span><span class="tool-purpose">Interactive WinRM shells.</span></div>
+          <div class="tool-row"><span class="tool-name">BloodHound + SharpHound · BloodHound.py</span><span class="tool-purpose">AD attack-path graphing.</span></div>
+        </div>
+        <div class="tools" style="margin-top:10px">
+          <div class="tool-head">Frameworks &amp; Post-Exploit</div>
+          <div class="tool-row"><span class="tool-name">Metasploit</span><span class="tool-purpose">The omnibus.</span></div>
+          <div class="tool-row"><span class="tool-name">LinPEAS · WinPEAS</span><span class="tool-purpose">From the PEASS-ng GitHub.</span></div>
+          <div class="tool-row"><span class="tool-name">PowerSploit / PowerUp</span><span class="tool-purpose">PowerShell offensive toolkit.</span></div>
+          <div class="tool-row"><span class="tool-name">mimikatz · pypykatz</span><span class="tool-purpose">Credential dumping.</span></div>
+        </div>
+        <div class="tools" style="margin-top:10px">
+          <div class="tool-head">Pivoting</div>
+          <div class="tool-row"><span class="tool-name">chisel · ligolo-ng · sshuttle · proxychains</span><span class="tool-purpose">Tunnels and SOCKS.</span></div>
+        </div>
+        <div class="tools" style="margin-top:10px">
+          <div class="tool-head">Wordlists &amp; Payloads</div>
+          <div class="tool-row"><span class="tool-name">SecLists</span><span class="tool-purpose">github.com/danielmiessler/SecLists — clone today.</span></div>
+          <div class="tool-row"><span class="tool-name">PayloadsAllTheThings</span><span class="tool-purpose">github.com/swisskyrepo/PayloadsAllTheThings.</span></div>
+          <div class="tool-row"><span class="tool-name">rockyou.txt</span><span class="tool-purpose">Pre-installed on Kali at <code>/usr/share/wordlists/</code>.</span></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">A.4</span><h3>Programming Runtime</h3></div>
+        <div class="grid-3">
+          <div class="mini"><div class="mini-title">Python 3</div><div class="mini-desc">+ pip + venv — your daily scripting language.</div></div>
+          <div class="mini"><div class="mini-title">Node.js</div><div class="mini-desc">For JS / web tooling.</div></div>
+          <div class="mini"><div class="mini-title">Go</div><div class="mini-desc">Many modern security tools require it (or its build chain).</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">A.5</span><h3>Reverse Engineering &amp; Binary</h3></div>
+        <div class="grid-3">
+          <div class="mini"><div class="mini-title">Ghidra</div><div class="mini-desc">Free, NSA-built, industry-grade.</div></div>
+          <div class="mini"><div class="mini-title">IDA Free · Binary Ninja</div><div class="mini-desc">Commercial RE; powerful free demos.</div></div>
+          <div class="mini"><div class="mini-title">gdb + pwndbg / gef</div><div class="mini-desc">Debugger plus modern enhancements.</div></div>
+          <div class="mini"><div class="mini-title">radare2 / cutter</div><div class="mini-desc">Open-source framework + GUI.</div></div>
+          <div class="mini"><div class="mini-title">pwntools</div><div class="mini-desc">Exploit-dev Python library.</div></div>
+        </div>
+      </div>
+
+      <label class="check" data-id="appA"><span class="box"></span> Mark Appendix A Reviewed</label>
+    </section>
+
+    <!-- ==================== APPENDIX B ==================== -->
+    <section class="phase appendix" id="appx-b">
+      <div class="phase-header">
+        <div class="phase-glyph">B</div>
+        <div>
+          <div class="phase-id">Appendix B · The Library</div>
+          <h2 class="phase-title">Resources — Free &amp; Paid</h2>
+          <div class="phase-subtitle">Every link you need, sorted by intent.</div>
+        </div>
+        <div class="duration-badge"><span class="val">Lifetime</span><span class="lbl">Use</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">B.1</span><h3>Free — Start Here</h3></div>
+        <div class="resources">
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag lab">Lab</span><span><b>TryHackMe</b> — Pre-Security → Complete Beginner → Jr Penetration Tester.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag lab">Lab</span><span><b>HackTheBox</b> — harder · less hand-holding · graduate to here.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag lab">Lab</span><span><b>HackTheBox Academy</b> — structured paths, freemium.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag">Free</span><span><b>PortSwigger Web Security Academy</b> — best web sec training, period.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag lab">Lab</span><span><b>OverTheWire</b> — Bandit, Natas, Leviathan wargames.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag lab">Lab</span><span><b>PicoCTF</b> — beginner-friendly CTF platform.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag lab">Lab</span><span><b>pwn.college</b> — binary exploitation from zero.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag">Free</span><span><b>HackTricks</b> — book.hacktricks.xyz — reference bible.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag">Free</span><span><b>GTFOBins · LOLBAS</b> — privesc reference per binary.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag">Free</span><span><b>CISA</b> — guides, alerts, advisories.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag">Free</span><span><b>MITRE ATT&amp;CK</b> — TTP knowledge base.</span></a>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">B.2</span><h3>YouTube — Daily Channels</h3></div>
+        <div class="resources">
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag video">Video</span><span><b>IppSec</b> — HackTheBox walkthroughs · mandatory.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag video">Video</span><span><b>John Hammond</b> — CTFs, malware, daily content.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag video">Video</span><span><b>The Cyber Mentor (Heath Adams)</b> — practical pentest content.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag video">Video</span><span><b>NetworkChuck</b> — networking, accessible style.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag video">Video</span><span><b>LiveOverflow</b> — binary exploitation, reverse engineering.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag video">Video</span><span><b>HackerSploit</b> — broad pentesting tutorials.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag video">Video</span><span><b>STÖK</b> — bug bounty culture and high-energy walkthroughs.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag video">Video</span><span><b>InsiderPhD</b> — bug bounty methodology.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag video">Video</span><span><b>Professor Messer</b> — CompTIA cert prep, free and excellent.</span></a>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">B.3</span><h3>Paid — Earned Their Place</h3></div>
+        <div class="resources">
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag paid">Paid</span><span><b>TCM Security Academy</b> — ~$30/mo · PEH, AD, Linux/Windows Privesc.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag paid">Paid</span><span><b>INE / eLearnSecurity</b> — eJPT, eCPPT, eWPTX paths.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag paid">Paid</span><span><b>Offensive Security PWK</b> — leads to the OSCP exam.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag paid">Paid</span><span><b>HackTheBox Academy paid tier</b> — quality structured paths.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag paid">Paid</span><span><b>PentesterLab</b> — web-focused, deep labs.</span></a>
+          <a class="resource" target="_blank" rel="noopener"><span class="r-tag paid">Paid</span><span><b>Altered Security</b> — AD attack courses (CRTP / CRTE).</span></a>
+        </div>
+      </div>
+
+      <label class="check" data-id="appB"><span class="box"></span> Mark Appendix B Reviewed</label>
+    </section>
+
+    <!-- ==================== APPENDIX C ==================== -->
+    <section class="phase appendix" id="appx-c">
+      <div class="phase-header">
+        <div class="phase-glyph">C</div>
+        <div>
+          <div class="phase-id">Appendix C · The Tomes</div>
+          <h2 class="phase-title">Books That Matter</h2>
+          <div class="phase-subtitle">Curated · sorted by stage of your journey.</div>
+        </div>
+        <div class="duration-badge"><span class="val">Yrs</span><span class="lbl">Reading</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">C.1</span><h3>Foundations</h3></div>
+        <div class="resources">
+          <a class="resource"><span class="r-tag book">Book</span><span><b>How Linux Works</b> — Brian Ward</span></a>
+          <a class="resource"><span class="r-tag book">Book</span><span><b>Linux Basics for Hackers</b> — OccupyTheWeb</span></a>
+          <a class="resource"><span class="r-tag book">Book</span><span><b>The Linux Command Line</b> — William Shotts · free PDF</span></a>
+          <a class="resource"><span class="r-tag book">Book</span><span><b>TCP/IP Illustrated, Vol. 1</b> — W. Richard Stevens</span></a>
+          <a class="resource"><span class="r-tag book">Book</span><span><b>Computer Networking: A Top-Down Approach</b> — Kurose &amp; Ross</span></a>
+          <a class="resource"><span class="r-tag book">Book</span><span><b>Automate the Boring Stuff with Python</b> — Sweigart · free online</span></a>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">C.2</span><h3>Core Pentesting</h3></div>
+        <div class="resources">
+          <a class="resource"><span class="r-tag book">Book</span><span><b>Penetration Testing</b> — Georgia Weidman</span></a>
+          <a class="resource"><span class="r-tag book">Book</span><span><b>The Hacker Playbook 3</b> — Peter Kim</span></a>
+          <a class="resource"><span class="r-tag book">Book</span><span><b>Red Team Field Manual (RTFM)</b> — Ben Clark</span></a>
+          <a class="resource"><span class="r-tag book">Book</span><span><b>Blue Team Field Manual</b> — Don Murdoch</span></a>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">C.3</span><h3>Web</h3></div>
+        <div class="resources">
+          <a class="resource"><span class="r-tag book">Book</span><span><b>The Web Application Hacker's Handbook</b> — Stuttard &amp; Pinto</span></a>
+          <a class="resource"><span class="r-tag book">Book</span><span><b>Real-World Bug Hunting</b> — Peter Yaworski</span></a>
+          <a class="resource"><span class="r-tag book">Book</span><span><b>Bug Bounty Bootcamp</b> — Vickie Li</span></a>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">C.4</span><h3>Binary &amp; Malware</h3></div>
+        <div class="resources">
+          <a class="resource"><span class="r-tag book">Book</span><span><b>Hacking: The Art of Exploitation</b> — Jon Erickson</span></a>
+          <a class="resource"><span class="r-tag book">Book</span><span><b>Practical Malware Analysis</b> — Sikorski &amp; Honig</span></a>
+          <a class="resource"><span class="r-tag book">Book</span><span><b>The Shellcoder's Handbook</b></span></a>
+          <a class="resource"><span class="r-tag book">Book</span><span><b>Practical Binary Analysis</b> — Dennis Andriesse</span></a>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">C.5</span><h3>Advanced &amp; Reference</h3></div>
+        <div class="resources">
+          <a class="resource"><span class="r-tag book">Book</span><span><b>Windows Internals</b> — Russinovich · graduate level</span></a>
+          <a class="resource"><span class="r-tag book">Book</span><span><b>Black Hat Python, 2nd Ed</b> — Justin Seitz</span></a>
+          <a class="resource"><span class="r-tag book">Book</span><span><b>Violent Python</b> — TJ O'Connor</span></a>
+        </div>
+      </div>
+
+      <label class="check" data-id="appC"><span class="box"></span> Mark Appendix C Reviewed</label>
+    </section>
+
+    <!-- ==================== APPENDIX D ==================== -->
+    <section class="phase appendix" id="appx-d">
+      <div class="phase-header">
+        <div class="phase-glyph">D</div>
+        <div>
+          <div class="phase-id">Appendix D · The Seals</div>
+          <h2 class="phase-title">Certifications &amp; Timeline</h2>
+          <div class="phase-subtitle">A certificate proves skill — it does not create it.</div>
+        </div>
+        <div class="duration-badge"><span class="val">4 yr</span><span class="lbl">Arc</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">D.1</span><h3>Beginner · Year 1</h3></div>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">CompTIA Security+</div><div class="mini-desc">Broad fundamentals. HR-friendly. Multiple choice exam.</div></div>
+          <div class="mini"><div class="mini-title">eJPT (INE)</div><div class="mini-desc">Junior Pentester · hands-on practical exam · beginner-friendly.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">D.2</span><h3>Intermediate · Year 2</h3></div>
+        <div class="grid-3">
+          <div class="mini"><div class="mini-title">CompTIA PenTest+</div><div class="mini-desc">Solid intermediate, theory + scenario.</div></div>
+          <div class="mini"><div class="mini-title">PNPT (TCM)</div><div class="mini-desc">Practical Network Pentester. AD-heavy. Well-respected.</div></div>
+          <div class="mini"><div class="mini-title">eCPPT (INE)</div><div class="mini-desc">More advanced eLearnSecurity cert.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">D.3</span><h3>Advanced · Year 3+</h3></div>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">OSCP</div><div class="mini-desc">The gold standard. Hard 24-hour hands-on exam. HR-recognized everywhere.</div></div>
+          <div class="mini"><div class="mini-title">CRTP / CRTE (Altered Security)</div><div class="mini-desc">Active Directory specialization tracks.</div></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">D.4</span><h3>Expert · Year 4+</h3></div>
+        <div class="grid-3">
+          <div class="mini"><div class="mini-title">OSEP</div><div class="mini-desc">Evasion and advanced exploitation.</div></div>
+          <div class="mini"><div class="mini-title">OSWE</div><div class="mini-desc">Web exploitation — white-box web app testing.</div></div>
+          <div class="mini"><div class="mini-title">CRTO (Zero-Point Security)</div><div class="mini-desc">Red Team Operator — Cobalt Strike–driven.</div></div>
+          <div class="mini"><div class="mini-title">OSED</div><div class="mini-desc">Exploit Development — Windows binary exploitation.</div></div>
+        </div>
+      </div>
+
+      <label class="check" data-id="appD"><span class="box"></span> Mark Appendix D Reviewed</label>
+    </section>
+
+    <!-- ==================== APPENDIX E ==================== -->
+    <section class="phase appendix" id="appx-e">
+      <div class="phase-header">
+        <div class="phase-glyph">E</div>
+        <div>
+          <div class="phase-id">Appendix E · The Calendar</div>
+          <h2 class="phase-title">The Monthly Plan</h2>
+          <div class="phase-subtitle">A realistic floor. Move faster if you can.</div>
+        </div>
+        <div class="duration-badge"><span class="val">48 mo</span><span class="lbl">Path</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">E.1</span><h3>Year One</h3></div>
+        <ul>
+          <li><b>Months 1–2</b> · <span class="code">Jun–Jul 2026</span> — Phases 0, 0.5, 1. Lab built. Touch-typing. Terminal-resident.</li>
+          <li><b>Months 3–5</b> · <span class="code">Aug–Oct 2026</span> — Linux mastery · bash scripting · THM Pre-Security + Complete Beginner · Python basics.</li>
+          <li><b>Months 6–8</b> · <span class="code">Nov 2026 – Jan 2027</span> — Networking deep dive · Wireshark fluency · Python intermediate · THM Jr Pentester (start).</li>
+          <li><b>Months 9–11</b> · <span class="code">Feb–Apr 2027</span> — Web fundamentals · PortSwigger Academy (half) · Windows + AD fundamentals.</li>
+          <li><b>Month 12</b> · <span class="code">May 2027</span> — First cert: <b>Security+</b>.</li>
+        </ul>
+      </div>
+      <div class="block">
+        <div class="block-head"><span class="marker">E.2</span><h3>Year Two · 2027–2028</h3></div>
+        <p>Finish Jr Pentester path · HackTheBox easy boxes · PortSwigger Academy (full) · TCM PEH · earn <b>eJPT</b>.</p>
+      </div>
+      <div class="block">
+        <div class="block-head"><span class="marker">E.3</span><h3>Year Three · 2028–2029</h3></div>
+        <p>HTB medium · AD deep · TCM PNPT course · earn <b>PNPT</b> · OSCP prep · apply for internships.</p>
+      </div>
+      <div class="block">
+        <div class="block-head"><span class="marker">E.4</span><h3>Year Four · 2029–2030</h3></div>
+        <p>Earn <b>OSCP</b> · apply for junior pentester roles · employable.</p>
+      </div>
+
+      <label class="check" data-id="appE"><span class="box"></span> Mark Appendix E Reviewed</label>
+    </section>
+
+    <!-- ==================== APPENDIX F ==================== -->
+    <section class="phase appendix" id="appx-f">
+      <div class="phase-header">
+        <div class="phase-glyph">F</div>
+        <div>
+          <div class="phase-id">Appendix F · The Discipline</div>
+          <h2 class="phase-title">Mindset &amp; Habits</h2>
+          <div class="phase-subtitle">The compound interest of small daily actions.</div>
+        </div>
+        <div class="duration-badge"><span class="val">Forever</span><span class="lbl">Practice</span></div>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">F.1</span><h3>Daily Non-Negotiables</h3></div>
+        <ul>
+          <li><b>2–4 hours focused work.</b> Phone in another room.</li>
+          <li><b>Take notes.</b> Every session. Every lesson.</li>
+          <li><b>One write-up per week.</b> Public on GitHub. Becomes your portfolio.</li>
+          <li><b>Sleep 7–8 hours.</b> Consolidation happens here.</li>
+          <li><b>One walk per day.</b> Brain processes problems while you walk.</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">F.2</span><h3>Weekly Rhythm</h3></div>
+        <ul>
+          <li>One TryHackMe / HackTheBox box minimum.</li>
+          <li>Re-read last week's notes.</li>
+          <li>Follow along with one IppSec walkthrough.</li>
+        </ul>
+      </div>
+
+      <div class="block">
+        <div class="block-head"><span class="marker">F.3</span><h3>Habits That Kill Beginners</h3></div>
+        <div class="grid-2">
+          <div class="mini"><div class="mini-title">Tutorial Hell</div><div class="mini-desc">Watching forever, building nothing.</div></div>
+          <div class="mini"><div class="mini-title">Tool Obsession</div><div class="mini-desc">Memorizing Burp menus instead of how the web actually works.</div></div>
+          <div class="mini"><div class="mini-title">Skipping Foundations</div><div class="mini-desc">Trying to exploit before understanding.</div></div>
+          <div class="mini"><div class="mini-title">Quitting When Stuck</div><div class="mini-desc">Stuck <em>is</em> the work.</div></div>
+        </div>
+      </div>
+
+      <label class="check" data-id="appF"><span class="box"></span> Mark Appendix F Reviewed</label>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer">
+      <svg class="sigil-mark" viewBox="0 0 100 100" aria-hidden="true">
+        <circle cx="50" cy="50" r="38" fill="none" stroke="#c9a961" stroke-width="2" stroke-dasharray="200 40"/>
+        <circle cx="86" cy="48" r="4" fill="#c9a961"/>
+      </svg>
+      <div>Ouroboros · The Pentester's Eternal Cycle</div>
+      <div style="margin-top:8px; opacity:0.6;">The serpent devours its tail — and begins again.</div>
+    </footer>
+
+  </main>
+</div>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
